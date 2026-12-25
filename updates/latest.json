@@ -1,7 +1,7 @@
 {
-  "version": "0.15.0",
+  "version": "0.15.1",
   "file": "Ashlight-Setup.exe",
-  "sha256": "3944dbeb2df13db21300be0201f45d31f6562a4febc4284b3be8c30860521462",
-  "appSha256": "c04a1dbacdd133b24bddf3c3bfdabed24bbbcbab864e4dac88aefc9064e38e40",
-  "notes": "Removed the decompiler and RAT checker, dropped Dark Boost, Screen Zoom and the screenshot tool, fixed the default theme, redesigned the sidebar, and added a developer plugin system with a marketplace."
+  "sha256": "63998dcee672ea011e8630aca4b53161143675be28b6295308867bea478728fd",
+  "appSha256": "aa2c1f03b7cc6032853f0b2b99e8d526efbdb9a57cf976cdd08a8bd8897a292a",
+  "notes": "Fixed Ashlight closing by itself when a song title had accented letters. The window now recovers if its web engine stops, and shows a clear message with a download link if WebView2 is missing. A Copy crash report button in Settings. Removed Edit Macro and the Plugins/Marketplace pages. New monitor picker in Colour, built-in picture backgrounds, a nicer Windows 10 look, snappier buttons, and no more welcome screen."
 }

@@ -1,2 +1,2 @@
 User-agent: *
-Disallow: /
+Disallow: /owner-k7q2/

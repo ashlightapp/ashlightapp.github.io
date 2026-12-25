@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.15.1",
+    "date": "2026-12-25",
+    "notes": "Fixed Ashlight closing by itself when a song title had accented letters. The window now recovers if its web engine stops, and shows a clear message with a download link if WebView2 is missing. A Copy crash report button in Settings. Removed Edit Macro and the Plugins/Marketplace pages. New monitor picker in Colour, built-in picture backgrounds, a nicer Windows 10 look, snappier buttons, and no more welcome screen."
+  },
+  {
     "version": "0.15.0",
     "date": "2026-11-25",
     "notes": "Removed the decompiler and RAT checker, dropped Dark Boost, Screen Zoom and the screenshot tool, fixed the default theme, redesigned the sidebar, and added a developer plugin system with a marketplace."
