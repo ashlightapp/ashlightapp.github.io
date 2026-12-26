@@ -1,7 +1,9 @@
 {
-  "version": "0.15.1",
+  "version": "0.16.0",
   "file": "Ashlight-Setup.exe",
-  "sha256": "63998dcee672ea011e8630aca4b53161143675be28b6295308867bea478728fd",
-  "appSha256": "aa2c1f03b7cc6032853f0b2b99e8d526efbdb9a57cf976cdd08a8bd8897a292a",
-  "notes": "Fixed Ashlight closing by itself when a song title had accented letters. The window now recovers if its web engine stops, and shows a clear message with a download link if WebView2 is missing. A Copy crash report button in Settings. Removed Edit Macro and the Plugins/Marketplace pages. New monitor picker in Colour, built-in picture backgrounds, a nicer Windows 10 look, snappier buttons, and no more welcome screen."
+  "sha256": "b4f848973cf177d18c6e865bab5868a51092a48dcb8fa6e11141ebc600e288c7",
+  "appSha256": "092a9ea649656dd4ddf0561992d731860e34742e07cd23d5f8d93c56b74ff587",
+  "portable": "Ashlight-Portable.zip",
+  "portableSha256": "29fe4a75bd308cf907e8a0b6ebe44117f97a11c6b1bdb43d3f800d961cbca5b9",
+  "notes": "Music pop-out: your song and its lyrics float on top of your game, with the words lighting up as they're sung. Three sizes, drag it anywhere, play and skip from it. Potato mode rebuilt: ready-made setups, four texture levels, a frame limit, low latency and V-Sync off on NVIDIA cards, for the game you pick. Aim trainer with your own crosshair, and a reaction test. PC stats with live graphs. Screen test for stuck pixels, banding and motion blur. Display page: use your colours only in the programs you pick, give each game its own setup, and warm the screen in the evening. Configs: turn your whole setup into a code and send it to a friend. New utilities: borderless windows, keep on top, microphone mute key, closest DNS server, headphone test, sensitivity converter, mouse test, startup manager and graphics restart. Find anything with Ctrl K, and a sidebar with categories inside categories. New colour filters, Punch, Fade and mid-tone controls. Crosshairs redrawn sharper, with more shapes, a second set of lines and per-game setups. Right-click any slider or card to reset it, with Undo. Soft shadows instead of outlines, a new music player, a shorter welcome and more fonts. Discord shows the game you are playing. The refresh rate setting is gone. A new setup with a proper icon, and a portable download."
 }

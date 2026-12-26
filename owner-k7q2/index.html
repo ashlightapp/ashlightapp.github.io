@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex, nofollow" />
     <meta name="referrer" content="no-referrer" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com https://ashlightapp.github.io https://app-804a9dc99f9869a8.up.railway.app; img-src 'self' https://avatars.githubusercontent.com; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com https://ashlightapp.github.io; img-src 'self' https://avatars.githubusercontent.com; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'" />
     <title>Ashlight panel</title>
     <link rel="icon" href="../assets/logo.png" />
-    <link rel="stylesheet" href="panel.css?v=0.15.1-my3iop9p" />
+    <link rel="stylesheet" href="panel.css?v=0.16.0-my3um4o9" />
   </head>
   <body>
     <div class="sky" aria-hidden="true"></div>
@@ -23,7 +23,7 @@
         <p class="muted">For whoever runs <code id="repo"></code>.</p>
         <ol class="steps">
           <li><a id="makeToken" class="button primary" target="_blank" rel="noopener">Make a token</a><span>GitHub opens with everything filled in.</span></li>
-          <li><span>Under <b>Repository access</b>, pick <b>Only select repositories</b> and choose <b>ttool</b>. Then press <b>Generate token</b>.</span></li>
+          <li><span>Under <b>Repository access</b>, pick <b>Only select repositories</b> and choose <b>ashlightapp.github.io</b>. Then press <b>Generate token</b>.</span></li>
           <li><span>Copy it and paste it here.</span></li>
         </ol>
         <form id="signInForm">
@@ -85,23 +85,31 @@
             <ul id="history" class="history"></ul>
           </section>
         </div>
-        <section class="card space-top">
-          <div class="row spread-row">
-            <h2>Suggestions</h2>
-            <div class="seg" id="suggestFilter">
-              <button data-f="pending" class="on">New</button>
-              <button data-f="accepted">Accepted</button>
-              <button data-f="done">Added</button>
-              <button data-f="declined">Declined</button>
-              <button data-f="">All</button>
+        <div class="cols space-top">
+          <section class="card">
+            <h2>Parts of the app</h2>
+            <p class="muted small">Switch one off if it has a problem. It leaves everyone's menu until you switch it back on. Nobody loses their settings.</p>
+            <div id="parts" class="parts"></div>
+          </section>
+          <section class="card" hidden>
+            <h2>Featured looks</h2>
+            <p class="muted small">These show at the top of everyone's Looks page. In Ashlight, open Looks and press Copy code, then paste it here.</p>
+            <ul id="looks" class="history"></ul>
+            <div class="two">
+              <label>Name<input id="lookName" maxlength="24" placeholder="Weekend neon" /></label>
+              <label>Code<input id="lookCode" placeholder="ASHLOOK1-" spellcheck="false" /></label>
             </div>
-          </div>
-          <p class="muted small">Accept one and Claude builds it next time you ask it to "do the accepted suggestions". People see the status in their app.</p>
+            <button id="addLook" class="ghost">Add look</button>
+          </section>
+        </div>
+        <section class="card space-top">
+          <h2>Ideas and reviews</h2>
+          <p class="muted small">Posted on GitHub. Nothing shows on the website until you show it here.</p>
           <ul id="suggestions" class="suggestions"></ul>
         </section>
       </section>
       <p id="status" class="status" role="status"></p>
     </main>
-    <script type="module" src="panel.js?v=0.15.1-my3iop9p"></script>
+    <script type="module" src="panel.js?v=0.16.0-my3um4o9"></script>
   </body>
 </html>
