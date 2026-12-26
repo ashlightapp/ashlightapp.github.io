@@ -230,6 +230,7 @@ footer .brand img { filter: brightness(0) opacity(0.9); }
   .top.at-hero nav a:first-child { display: block; }
   .top nav { font-size: 14px; }
   .top nav a { padding: 8px 7px; white-space: nowrap; }
+  .top:not(.at-hero):has(.top-get) .brand { font-size: 0; gap: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
