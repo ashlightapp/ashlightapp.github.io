@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.16.1",
+    "date": "2026-12-26",
+    "notes": "The Security card, for people who also have AshGuard, now lets you choose your own PIN. The PIN stays on your PC."
+  },
+  {
     "version": "0.16.0",
     "date": "2026-12-26",
     "notes": "Music pop-out: your song and its lyrics float on top of your game, with the words lighting up as they're sung. Three sizes, drag it anywhere, play and skip from it. Potato mode rebuilt: ready-made setups, four texture levels, a frame limit, low latency and V-Sync off on NVIDIA cards, for the game you pick. Aim trainer with your own crosshair, and a reaction test. PC stats with live graphs. Screen test for stuck pixels, banding and motion blur. Display page: use your colours only in the programs you pick, give each game its own setup, and warm the screen in the evening. Configs: turn your whole setup into a code and send it to a friend. New utilities: borderless windows, keep on top, microphone mute key, closest DNS server, headphone test, sensitivity converter, mouse test, startup manager and graphics restart. Find anything with Ctrl K, and a sidebar with categories inside categories. New colour filters, Punch, Fade and mid-tone controls. Crosshairs redrawn sharper, with more shapes, a second set of lines and per-game setups. Right-click any slider or card to reset it, with Undo. Soft shadows instead of outlines, a new music player, a shorter welcome and more fonts. Discord shows the game you are playing. The refresh rate setting is gone. A new setup with a proper icon, and a portable download."
