@@ -1,9 +1,9 @@
 {
-  "version": "0.16.1",
+  "version": "0.20.0",
   "file": "Ashlight-Setup.exe",
-  "sha256": "7365ba9c8e4cadb1cc6a67459c98aa8922fed61218f694a331d28c6a19621093",
-  "appSha256": "f3a56b99bca47448ac7aab370eb8f65ed8779593c8f18cf4d8e11f515200bf5c",
+  "sha256": "d68fb9f3e24f499a1e6cc68c0aa525e11e59277bdfd8a638ae469bb2ad5f0f16",
+  "appSha256": "017903f1dc70fc423bda71d1df93a9efbd26dce50920b65cb9ae5cb6fcbf1e1c",
   "portable": "Ashlight-Portable.zip",
-  "portableSha256": "4f98d723cf2bbc51a3196e42e36ed6dbeae854b7e06332eb5756f0c44d32b3a7",
-  "notes": "The Security card, for people who also have AshGuard, now lets you choose your own PIN. The PIN stays on your PC."
+  "portableSha256": "7c90773aa49b76c6151c5f8a7425c93be867b507f6b3da8c0037ce51377e380d",
+  "notes": "Go back to a song you played lately with one click. Change the volume of your player on the Music page, or of each program under Sound. Set your monitor's brightness, contrast, size and refresh rate under Display. PC usage shows what your PC is busy with and what is using the most. New tools: a timer, a colour picker and a note. Put your own picture on your Discord card. Cleaning, privacy and the safety check are no longer part of Ashlight."
 }

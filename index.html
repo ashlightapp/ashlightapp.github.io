@@ -5,14 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'" />
     <title>Ashlight, a display and music app for gamers</title>
-    <meta name="description" content="Colour, crosshair, lyrics and game tools for Windows in one small free app. Close it and your screen goes back to normal." />
+    <meta name="description" content="Colour, music and small tools for gaming on Windows, in one free app. Close it and your screen goes back to normal." />
     <meta property="og:title" content="Ashlight, a display and music app for gamers" />
-    <meta property="og:description" content="Colour, crosshair, lyrics and game tools for Windows in one small free app. Close it and your screen goes back to normal." />
+    <meta property="og:description" content="Colour, music and small tools for gaming on Windows, in one free app. Close it and your screen goes back to normal." />
     <meta property="og:image" content="https://ashlightapp.github.io/assets/icon.png" />
-    <meta name="theme-color" content="#3f4245" />
+    <meta name="theme-color" content="#e9eaeb" />
     <link rel="icon" href="assets/icon.png" />
-    <link rel="preload" href="assets/clouds.jpg" as="image" />
-    <link rel="stylesheet" href="style.css?v=0.16.1-my3uu34c" />
+    <link rel="stylesheet" href="style.css?v=0.20.0-my54oo8t" />
   </head>
   <body>
     <div class="announce" id="announce" hidden></div>
@@ -21,6 +20,7 @@
       <a class="brand" href="#"><img src="assets/logo.png" alt="" width="24" height="24" />Ashlight</a>
       <nav aria-label="Main">
         <a href="#features">Features</a>
+        <a class="top-guard" href="ashguard.html">AshGuard</a>
         <a href="updates.html">What’s new</a>
         <a href="community.html">Community</a>
         <a class="top-get" href="#download">Download</a>
@@ -29,105 +29,115 @@
 
     <main>
       <section class="hero">
-        <div class="sky" aria-hidden="true"><i></i></div>
         <div class="wrap hero-in">
-          <h1><span>Your screen,</span> <span>tuned for the game.</span></h1>
-          <div class="hero-foot">
-            <p>Colour, crosshair, lyrics and game tools in one small free app. Close it and your screen goes back to how it was.</p>
+        <div class="hero-say">
+            <h1>Your screen, tuned for the game</h1>
+            <p>Colour, music and small tools in one free app. Close it and your screen goes back to how it was.</p>
             <div class="get">
-              <a class="button" id="heroButton" href="updates/Ashlight-Setup.exe" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19.5h14" /></svg>Download for Windows</a>
-              <a class="button glass" data-portable href="updates/Ashlight-Portable.zip" download>Portable</a>
+              <a class="button blue" id="heroButton" href="updates/Ashlight-Setup.exe" download><svg viewBox="0 0 24 24" aria-hidden="true"><path class="arrow" d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5" /><path d="M5 19.500h14" /></svg>Download for Windows</a>
+              <a class="button" data-portable href="updates/Ashlight-Portable.zip" download>Portable</a>
             </div>
           </div>
+          <nav class="live" aria-label="What’s inside">
+            <a class="wide blue" href="#f-screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.7 0 2-1.2 1.4-2.2-.8-1.5.2-2.8 1.8-2.800H17a4 4 0 0 0 4-4c0-5-4-9-9-9z"/><path d="M7.5 12h.01M9.5 7.800h.01M14.5 7.800h.01"/></svg><span class="say"><span>Colour</span><span>Brighter shadows, richer colour</span></span></a>
+            <a class="ink" href="#f-music"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg><span class="say"><span>Music</span><span>Lyrics, volume, played lately</span></span></a>
+            <a href="#f-tools"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.300a4 4 0 0 0-5.3 5.300L3.5 17.500a2 2 0 0 0 3 3l5.9-5.900a4 4 0 0 0 5.3-5.300l-2.6 2.6-2.7-.3-.3-2.700z"/></svg><span class="say"><span>Tools</span><span>Timer, mixer, colour picker</span></span></a>
+            <a href="#f-screen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12.5" rx="1"/><path d="M8 20.500h8M12 16.500v4"/></svg><span class="say"><span>Display</span><span>Brightness, size, refresh rate</span></span></a>
+            <a class="ink" href="#f-pc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a8.500 8.500 0 1 1 16 0"/><path d="M12 15l4-5.500"/><circle cx="12" cy="16" r="1.300"/></svg><span class="say"><span>Performance</span><span>See what slows you down</span></span></a>
+            <a class="wide" href="#f-yours"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h9M17 8h3M4 16h3M11 16h9"/><circle cx="15" cy="8" r="2"/><circle cx="9" cy="16" r="2"/></svg><span class="say"><span>Make it yours</span><span>Themes, keys, configs and backups</span></span></a>
+          </nav>
         </div>
       </section>
 
-      <section class="wrap" id="features">
-        <div class="head reveal">
-          <h2>Lyrics that float over your game</h2>
-          <p>Pop your music out. It stays on top, and the words light up as they’re sung.</p>
+      <section class="wrap inside" id="features">
+        <div class="index">
+          <h2>Everything inside</h2>
+          <nav aria-label="Features" id="index">
+            <a href="#f-screen">Screen</a>
+            <a href="#f-music">Music</a>
+            <a href="#f-tools">Tools</a>
+            <a href="#f-pc">Performance</a>
+            <a href="#f-yours">Make it yours</a>
+          </nav>
         </div>
-        <div class="stage reveal" aria-hidden="true">
-          <div class="pop" id="pop">
-            <div class="pop-head"><span class="pop-art"></span><span><b>Example Song</b><small>Example Artist</small></span></div>
-            <div class="pop-rail"><i id="popRail"></i></div>
-            <div class="pop-words" id="popWords"></div>
+        <div class="groups">
+          <article class="group reveal" id="f-screen">
+            <h3>Screen</h3>
+            <p>Sliders regrade the whole screen while you play.</p>
+            <dl>
+              <div><dt>Colour</dt><dd>Brightness, contrast, gamma, shadows, warmth and more. Right-click any slider to reset it.</dd></div>
+              <div><dt>Per game</dt><dd>Colours can come on with the programs you pick, and leave when you do.</dd></div>
+              <div><dt>Your monitor</dt><dd>Set its brightness, contrast, size and refresh rate without its fiddly buttons.</dd></div>
+              <div><dt>Private overlays</dt><dd>Keep your pop-outs out of recordings and screen sharing.</dd></div>
+            </dl>
+          </article>
+          <article class="group reveal" id="f-music">
+            <h3>Music</h3>
+            <p>Works with Spotify, your browser and most other players.</p>
+            <dl>
+              <div><dt>Lyrics in time</dt><dd>Each word lights up as it’s sung, for songs that have timed lyrics.</dd></div>
+              <div><dt>Pop-out</dt><dd>A card, just the words, or one slim row. Let clicks pass through to the game.</dd></div>
+              <div><dt>Control</dt><dd>Pause, skip and change only the player’s volume. A sleep timer stops it for you.</dd></div>
+              <div><dt>Played lately</dt><dd>Click a song you had on and Ashlight goes back to it in your player.</dd></div>
+            </dl>
+          </article>
+          <article class="group reveal" id="f-tools">
+            <h3>Tools</h3>
+            <p>The small jobs you’d otherwise search for.</p>
+            <dl>
+              <div><dt>Windows</dt><dd>Make a game borderless, or keep any window on top.</dd></div>
+              <div><dt>Connection</dt><dd>Delay, jitter and lost packets, and which name server answers you first.</dd></div>
+              <div><dt>Sound</dt><dd>A volume for each program, one key to mute your microphone, and a headphone test.</dd></div>
+              <div><dt>Timer and notes</dt><dd>A timer, a note that saves itself and a picker for any colour on your screen.</dd></div>
+            </dl>
+          </article>
+          <article class="group reveal" id="f-pc">
+            <h3>Performance</h3>
+            <p>See what your PC is busy with, and give the game more room.</p>
+            <dl>
+              <div><dt>PC usage</dt><dd>The last minute of your processor, memory and NVIDIA graphics card.</dd></div>
+              <div><dt>Using the most</dt><dd>The heaviest programs right now. Close one the normal way, so it can still ask you to save.</dd></div>
+              <div><dt>Boost</dt><dd>Top power plan, Game Mode and no background recording. It all goes back when Ashlight closes.</dd></div>
+              <div><dt>Drives</dt><dd>How much space is left on each one.</dd></div>
+            </dl>
+          </article>
+          <article class="group reveal" id="f-yours">
+            <h3>Make it yours</h3>
+            <p>Your look, your keys, your setup.</p>
+            <dl>
+              <div><dt>Configs</dt><dd>Save a setup, or turn it into one line of text a friend can paste.</dd></div>
+              <div><dt>Themes</dt><dd>Windows 10, dark or light, with fonts, an accent colour and your own background.</dd></div>
+              <div><dt>Keys</dt><dd>Put the things you use most on any key.</dd></div>
+              <div><dt>Backups</dt><dd>Your settings are saved as you go, so a mistake is easy to undo.</dd></div>
+            </dl>
+          </article>
+        </div>
+      </section>
+
+      <section class="wrap" id="ashguard">
+        <div class="guard reveal">
+          <div class="guard-top">
+            <div>
+              <h2>AshGuard</h2>
+              <p>A second pair of eyes for your PC. It reads what mods, programs and scripts really do, and looks for what gets aimed at gamers: stolen Minecraft, Discord and Steam logins, hidden miners and remote control.</p>
+              <p><a href="ashguard.html">See everything it checks</a></p>
+            </div>
+            <div class="price">
+              <strong>$10</strong>
+              <span>One payment, yours to keep</span>
+              <em>Not on sale yet</em>
+            </div>
           </div>
+          <dl>
+            <div><dt>Reads mods from the inside</dt><dd>Finds code that takes your login, hides web addresses or downloads more code, even in a jar packed inside another jar.</dd></div>
+            <div><dt>Four kinds of scan</dt><dd>Basic, Strict, Full system and Custom. Files that haven’t changed are skipped next time.</dd></div>
+            <div><dt>Removal that checks itself</dt><dd>Closes the threat, takes out what starts it, locks it away and looks again. One button puts it all back.</dd></div>
+            <div><dt>Live guard</dt><dd>Checks new downloads, programs as they start, USB sticks and commands hidden in PowerShell.</dd></div>
+            <div><dt>Ransomware trap</dt><dd>Hidden files that nobody should touch. If one changes, AshGuard looks for the unknown program behind it, pauses it and asks you.</dd></div>
+            <div><dt>Clean, fix and privacy</dt><dd>Clears leftover files, and shows which programs used your microphone, camera or location.</dd></div>
+          </dl>
+          <p class="guard-note">AshGuard is a second check. Keep your main antivirus on, such as Windows Defender or Malwarebytes. No scanner finds everything. Ashlight itself stays free.</p>
         </div>
-        <dl class="facts">
-          <div class="reveal"><dt>Any player</dt><dd>Spotify, your browser or whatever else is playing. Pause, skip and jump from the pop-out.</dd></div>
-          <div class="reveal"><dt>Three sizes</dt><dd>A card, just the words, or one slim row. Drag it anywhere.</dd></div>
-          <div class="reveal"><dt>Out of the way</dt><dd>Let clicks go through it to the game, or hide it with a key.</dd></div>
-        </dl>
-      </section>
-
-      <section class="wrap" id="look">
-        <div class="head reveal">
-          <h2>Your screen, your colours</h2>
-          <p>Sliders and filters regrade the whole screen while you play. Here are a few moods you could make.</p>
-        </div>
-        <div class="scene reveal" id="scene">
-            <svg class="land" id="land" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-              <defs>
-                <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c86c6"/><stop offset=".55" stop-color="#a9c8df"/><stop offset="1" stop-color="#f3d9b4"/></linearGradient>
-                <radialGradient id="g2"><stop offset="0" stop-color="#fff3cf"/><stop offset=".22" stop-color="#ffe9b0"/><stop offset="1" stop-color="#ffe2a0" stop-opacity="0"/></radialGradient>
-                <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7f8fb8"/><stop offset="1" stop-color="#b7b6c6"/></linearGradient>
-                <linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d8a63"/><stop offset="1" stop-color="#86a469"/></linearGradient>
-                <linearGradient id="g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d7443"/><stop offset="1" stop-color="#274e30"/></linearGradient>
-                <linearGradient id="g6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#23452c"/><stop offset="1" stop-color="#132719"/></linearGradient>
-              </defs>
-              <rect width="1200" height="560" fill="url(#g1)"/>
-              <circle cx="820" cy="190" r="250" fill="url(#g2)"/><circle cx="820" cy="190" r="44" fill="#fff6dc"/>
-              <path fill="url(#g3)" d="M0 330 130 236l74 46 118-120 92 96 70-44 120 98 104-70 88 58 128-118 112 104 72-48 92 74v210H0z"/>
-              <path fill="#fff" fill-opacity=".72" d="m322 162 40 42-26 8-18-10-22 14-12-14zM924 182l36 33-22 9-16-10-22 12-8-13z"/>
-              <path fill="url(#g4)" d="M0 392c160-66 300-58 440-16s260 34 400-14 250-40 360-8v206H0z"/>
-              <path fill="#d8c8a2" d="M560 412c40 26-70 46-20 84s150 40 130 64h110c30-40-70-56-116-80s30-40-50-70z"/>
-              <path fill="url(#g5)" d="M0 452c120-46 280-40 400 6s150 40 160 102H0zM1200 420c-130-20-300 10-390 66-50 32-60 48-66 74h456z"/>
-              <path fill="#8c4a37" d="M936 372h96v74h-96z"/><path fill="#5d2f26" d="m922 376 62-48 62 48z"/><path fill="#ffd36b" d="M954 392h20v20h-20zm42 0h20v20h-20z"/>
-              <g fill="url(#g6)"><path d="M92 330l54 120h-34v32H72v-32H38zM214 372l40 88h-24v24h-32v-24h-24zM1108 338l50 112h-32v32h-36v-32h-32z"/></g>
-              <path fill="#d9432f" d="M664 474h20v34h-20z"/><circle cx="674" cy="464" r="10" fill="#e8b48c"/>
-            </svg>
-          <div class="looks" id="looks" role="group" aria-label="Colour examples"></div>
-        </div>
-      </section>
-
-      <section class="wrap pair">
-        <article class="reveal">
-          <div class="shot"><img src="assets/app/crosshair.webp" width="1300" height="1000" alt="The Crosshair page with ready-made crosshairs and a preview." loading="lazy" /></div>
-          <h3>A crosshair you can see</h3>
-          <p>Twenty-nine shapes or your own image. Show it always, only while aiming, or on a key.</p>
-        </article>
-        <article class="reveal">
-          <div class="shot"><img src="assets/app/display.webp" width="1300" height="1000" alt="The Display page, choosing which game the colours are for." loading="lazy" /></div>
-          <h3>Only in the games you choose</h3>
-          <p>Pick a program and your colours come on while it’s in front, then leave when you do. Each game can have its own setup.</p>
-        </article>
-      </section>
-
-      <section class="wrap" id="pro">
-        <div class="head reveal">
-          <h2>Potato mode, done properly</h2>
-          <p>Choose a game and trade its looks for frames. Turning it off puts everything back.</p>
-        </div>
-        <figure class="shot reveal"><img src="assets/app/potato.webp" width="1800" height="1140" alt="The Potato mode page: a chosen game, ready-made setups, four texture levels, a frame limit and latency switches." loading="lazy" /></figure>
-        <dl class="facts">
-          <div class="reveal"><dt>Softer textures</dt><dd>Four levels, from untouched to mashed. Many newer games ignore this part.</dd></div>
-          <div class="reveal"><dt>Frame limit</dt><dd>Hold a game at the FPS you pick for a cooler, steadier PC.</dd></div>
-          <div class="reveal"><dt>Low latency</dt><dd>Fewer frames waiting in line. All of this needs an NVIDIA card.</dd></div>
-        </dl>
-      </section>
-
-      <section class="wrap rest">
-        <h2 class="reveal">Also inside</h2>
-        <dl class="list">
-          <div class="reveal"><dt>Aim trainer</dt><dd>Flick, precision and tracking with your own crosshair, plus a reaction test. It remembers your best.</dd></div>
-          <div class="reveal"><dt>Config codes</dt><dd>Turn your colours, crosshair and style into one line of text. A friend pastes it and has your setup.</dd></div>
-          <div class="reveal"><dt>Game boost</dt><dd>Five Windows settings for gaming in one click. They go back when Ashlight closes.</dd></div>
-          <div class="reveal"><dt>Screen test</dt><dd>Find stuck pixels, banding and motion blur in full screen.</dd></div>
-          <div class="reveal"><dt>Utilities</dt><dd>Borderless windows, keep on top, a mute key that works everywhere, connection, headphone and mouse tests, and a sensitivity converter.</dd></div>
-          <div class="reveal"><dt>Evening warmth</dt><dd>Your screen eases warmer at the hours you set, on top of your game colours.</dd></div>
-          <div class="reveal"><dt>Right-click to reset</dt><dd>Any slider, or a whole card. Undo is right there if you didn’t mean it.</dd></div>
-        </dl>
       </section>
 
       <section class="wrap" id="said" hidden>
@@ -135,23 +145,43 @@
         <div class="reviews" id="reviews"></div>
       </section>
 
+      <section class="wrap asked" id="questions">
+        <h2 class="reveal">Good to know</h2>
+        <div class="qa">
+          <details class="reveal"><summary>The music pop-out doesn’t show in a game</summary><p>Set the game to borderless window. In true full screen, Windows gives the game the whole screen and nothing can sit on top. Ashlight can also make a windowed game borderless for you.</p></details>
+          <details class="reveal"><summary>Windows says it protected my PC</summary><p>Ashlight isn’t signed yet, so Windows doesn’t know who made it. Click More info, then Run anyway. You can check the file first with the code under the download button.</p></details>
+          <details class="reveal"><summary>Can I get banned for using it?</summary><p>Ashlight draws on top of the screen and never opens or changes a running game. Still, each game sets its own rules about overlays, and nobody can promise what an anti-cheat will do. Check the rules before you play online.</p></details>
+          <details class="reveal"><summary>What happens when I close it?</summary><p>Your colours go back to normal, the pop-out leaves the screen, and anything Ashlight switched on in Windows is switched back.</p></details>
+          <details class="reveal"><summary>My antivirus warns me about it</summary><p>Ashlight is new, few people have it and it isn’t signed, so some antivirus programs guess that it’s risky. Leave your antivirus on. Check that you got the file from this page and that its code matches the one under the download button. Then you can <a href="community.html">tell us which antivirus and what it said</a>, so we can report the mistake to its maker.</p></details>
+          <details class="reveal"><summary>How do updates work?</summary><p>Ashlight fetches a new version in the background and checks it against the published code. It installs when you close the app. If anything goes wrong, the version you had is put back. You can turn this off in Settings.</p></details>
+        </div>
+      </section>
+
       <section class="wrap" id="download">
-        <div class="download reveal">
-          <div class="card">
+        <div class="download reveal" id="dlBox">
+          <div class="dl-main">
             <h2>Get Ashlight</h2>
             <p class="meta" id="dlMeta">Windows 10 and 11</p>
-            <a class="button dark" id="dlButton" href="updates/Ashlight-Setup.exe" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19.5h14" /></svg>Download setup</a>
-            <a class="button light" data-portable href="updates/Ashlight-Portable.zip" download>Download portable</a>
-            <p class="note">Portable needs no install. Unzip it anywhere, even a USB stick, and it keeps its settings beside itself.</p>
+            <div class="get">
+              <a class="button blue" id="dlButton" href="updates/Ashlight-Setup.exe" download><svg viewBox="0 0 24 24" aria-hidden="true"><path class="arrow" d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5" /><path d="M5 19.500h14" /></svg>Download setup</a>
+              <a class="button" id="dlPortable" data-portable href="updates/Ashlight-Portable.zip" download>Download portable</a>
+            </div>
             <p class="elsewhere" id="dlElsewhere" hidden>Ashlight runs on Windows. Open this page on your PC to get it.</p>
+          </div>
+          <div class="check">
+            <p>Free, with no account. Portable needs no install: unzip it anywhere, even on a USB stick, and it keeps its settings beside itself.</p>
             <details>
-              <summary>Before you install</summary>
-              <p>If Windows says it protected your PC, click More info, then Run anyway. Ashlight isn’t signed yet, so Windows doesn’t know it.</p>
-              <p>The crosshair needs your game in borderless window. Some games have rules about overlays, so check before playing online.</p>
-              <p>To check the setup file, run this in PowerShell from its folder and compare:</p>
+              <summary>Check the setup file</summary>
+              <p>Run this in PowerShell from its folder and compare:</p>
               <code class="command">Get-FileHash Ashlight-Setup.exe</code>
               <div class="hash"><span>SHA-256</span><code id="dlHash"><a href="updates/latest.json">See latest.json</a></code><button type="button" id="copyHash" hidden>Copy</button></div>
             </details>
+          </div>
+          <div class="started" id="started" aria-live="polite">
+            <div><div class="started-in">
+              <p class="started-title"><b id="startedTitle">Your download is starting</b> <a id="again" href="updates/Ashlight-Setup.exe" download>Nothing happened? Try again</a></p>
+              <ol id="startedSteps"></ol>
+            </div></div>
           </div>
         </div>
       </section>
@@ -161,6 +191,6 @@
       <span class="brand"><img src="assets/logo.png" alt="" width="20" height="20" />Ashlight</span>
       <nav aria-label="Footer"><a href="updates.html">What’s new</a><a href="community.html">Community</a><a href="https://github.com/ashlightapp/ashlightapp.github.io">GitHub</a></nav>
     </footer>
-    <script type="module" src="site.js?v=0.16.1-my3uu34c"></script>
+    <script type="module" src="site.js?v=0.20.0-my54oo8t"></script>
   </body>
 </html>

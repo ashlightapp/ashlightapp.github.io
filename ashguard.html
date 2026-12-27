@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'" />
+    <title>AshGuard, a second security check for gaming PCs</title>
+    <meta name="description" content="AshGuard reads what mods, programs and scripts really do, removes what starts them, and checks again afterwards." />
+    <meta property="og:title" content="AshGuard, a second security check for gaming PCs" />
+    <meta property="og:description" content="AshGuard reads what mods, programs and scripts really do, removes what starts them, and checks again afterwards." />
+    <meta name="theme-color" content="#1b1c1f" />
+    <link rel="icon" href="assets/icon.png" />
+    <link rel="stylesheet" href="ashguard.css?v=0.20.0-my54oo8t" />
+  </head>
+  <body>
+    <header class="bar">
+      <a class="name" href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8-7 10-4-2-7-5.4-7-10V6z" /></svg>AshGuard</a>
+      <nav aria-label="Main"><a href="#checks">What it checks</a><a href="#scans">Scans</a><a href="#removal">Removal</a><a href="#limits">Limits</a><a href="./">Ashlight</a></nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="wide">
+          <h1>It reads the mod before Minecraft does.</h1>
+          <p>AshGuard opens mods, programs and scripts and looks at what their code does. A file name can lie. Code that takes your login and sends it to a stranger can’t.</p>
+          <div class="buy"><strong>$10</strong><span>One payment, yours to keep.<br />Not on sale yet.</span></div>
+          <svg class="scan" viewBox="0 0 24 24" aria-hidden="true"><defs><clipPath id="shield"><path d="M12 2l8 3.2v5.6c0 5.2-3.4 9-8 11.2-4.6-2.2-8-6-8-11.2V5.2z" /></clipPath></defs><path class="body" d="M12 2l8 3.2v5.6c0 5.2-3.4 9-8 11.2-4.6-2.2-8-6-8-11.2V5.2z" /><g clip-path="url(#shield)"><rect class="beam" x="3" y="2" width="18" height="7" /></g><path class="tick" d="M8.4 12l2.5 2.5 4.7-5" /></svg>
+        </div>
+      </section>
+
+      <section class="wide" id="checks">
+        <h2>What it checks</h2>
+        <div class="window">
+          <div class="side" role="tablist" aria-label="What AshGuard checks" aria-orientation="vertical">
+            <button role="tab" id="t-mods" aria-controls="p-mods" aria-selected="true">Minecraft</button>
+            <button role="tab" id="t-files" aria-controls="p-files" aria-selected="false" tabindex="-1">Programs and scripts</button>
+            <button role="tab" id="t-start" aria-controls="p-start" aria-selected="false" tabindex="-1">Startup and services</button>
+            <button role="tab" id="t-run" aria-controls="p-run" aria-selected="false" tabindex="-1">Running now</button>
+            <button role="tab" id="t-worm" aria-controls="p-worm" aria-selected="false" tabindex="-1">Drives and worms</button>
+            <button role="tab" id="t-net" aria-controls="p-net" aria-selected="false" tabindex="-1">Internet and access</button>
+            <button role="tab" id="t-live" aria-controls="p-live" aria-selected="false" tabindex="-1">While you play</button>
+            <button role="tab" id="t-tweak" aria-controls="p-tweak" aria-selected="false" tabindex="-1">Tweaks</button>
+          </div>
+          <div class="panes">
+            <article role="tabpanel" id="p-mods" aria-labelledby="t-mods"><h3>Minecraft</h3>
+              <p>Mods, resource packs, shader packs, launchers and Java itself, in 13 launchers from Prism to Lunar.</p>
+              <ul><li>Code that takes your login token and has a hidden or throwaway place to send it</li><li>Mods that download more code and run it, or unlock code hidden inside themselves</li><li>Web addresses written backwards, scrambled or letter by letter</li><li>Programs dressed up as pictures, and jars packed inside jars</li><li>Mods that change other mods, which is how Fractureiser spread in 2023</li><li>Start options that load code before the game does</li></ul></article>
+            <article role="tabpanel" id="p-files" aria-labelledby="t-files"><h3>Programs and scripts</h3>
+              <p>EXE and DLL files, drivers, PowerShell and batch scripts, shortcuts, ZIP archives and Office macros.</p>
+              <ul><li>Programs that collect Discord, Steam, Roblox, browser and wallet logins</li><li>Hidden miners, remote control, keyloggers and ransomware</li><li>Commands hidden as scrambled text</li><li>Broken or missing signatures, and Microsoft’s list of dangerous drivers</li></ul></article>
+            <article role="tabpanel" id="p-start" aria-labelledby="t-start"><h3>Startup and services</h3>
+              <p>Everything that starts by itself, with the program behind it checked as well.</p>
+              <ul><li>Startup entries and folders, scheduled tasks, services and drivers</li><li>Tasks that were made invisible to Windows’ own tools</li><li>Programs that open in place of another one</li><li>Commands left in Windows’ management service</li></ul></article>
+            <article role="tabpanel" id="p-run" aria-labelledby="t-run"><h3>Running now</h3>
+              <p>What is in memory at this moment, not only what is on the disk.</p>
+              <ul><li>Programs that are missing from Windows’ own list</li><li>A second program hidden in the memory of a normal one</li><li>Suspicious files loaded inside programs you trust</li></ul></article>
+            <article role="tabpanel" id="p-worm" aria-labelledby="t-worm"><h3>Drives and worms</h3>
+              <p>Worms copy themselves to USB sticks and wait for someone to click.</p>
+              <ul><li>Sticks that start a program by themselves</li><li>Shortcuts that took the place of a folder. AshGuard makes your real folder visible again</li><li>Programs named after your own folders</li><li>The same bad file in several places, removed together</li></ul></article>
+            <article role="tabpanel" id="p-net" aria-labelledby="t-net"><h3>Internet and access</h3>
+              <p>Who is connected, and who could see or control your PC.</p>
+              <ul><li>Every program that is online, with a button to block it</li><li>Browser extensions and what each one may read</li><li>Certificates that let someone read secure websites</li><li>Remote control, and who used your camera or microphone</li></ul></article>
+            <article role="tabpanel" id="p-live" aria-labelledby="t-live"><h3>While you play</h3>
+              <p>The live guard checks new files and programs as they arrive.</p>
+              <ul><li>Downloads, USB sticks, new programs and hidden PowerShell commands</li><li>A trap file for ransomware: when an unknown program changes it, AshGuard pauses that program and asks you</li><li>Gaming mode, which keeps scans to two processor threads</li></ul></article>
+            <article role="tabpanel" id="p-tweak" aria-labelledby="t-tweak"><h3>Tweaks</h3>
+              <p>Windows settings for games, privacy, network and safety, plus the apps that start with your PC. It also clears leftover files and shows which programs used your microphone, camera or location.</p>
+              <ul><li>Each one says what it changes and what you give up</li><li>Settings your PC doesn’t have can’t be switched on</li><li>Your old setting is saved first, and one button undoes them all</li><li>None of them turn off Windows’ security or updates</li></ul></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="wide" id="scans">
+        <h2>Four scans</h2>
+        <div class="tiles">
+          <div class="tile big"><h3>Basic</h3><p>Downloads, desktop, temporary files, Minecraft mods, startup, drivers, running programs and USB sticks. The one to run often.</p></div>
+          <div class="tile"><h3>Strict</h3><p>All your folders, programs and Java. It opens every file whatever its name says and shows small doubts too, so expect some false alarms.</p></div>
+          <div class="tile"><h3>Full system</h3><p>Every file on every drive in the PC. Files that haven’t changed since last time are skipped.</p></div>
+          <div class="tile"><h3>Custom</h3><p>Only the drives, folders and kinds of files you choose.</p></div>
+        </div>
+        <p class="aside">On our test PC, a strict scan of 108,911 game, Java and document files took 46 seconds and raised one low-level false alarm.</p>
+      </section>
+
+      <section class="dark" id="removal">
+        <div class="wide">
+          <h2>Removal that checks its own work</h2>
+          <ol>
+            <li><h3>Stop it</h3><p>Everything that runs the file is paused, then closed, so one part can’t bring back another.</p></li>
+            <li><h3>Cut its return</h3><p>Startup entries, tasks and services that start it are taken out.</p></li>
+            <li><h3>Lock it away</h3><p>The file and every copy found go to the vault, where they can’t run.</p></li>
+            <li><h3>Look again</h3><p>AshGuard checks whether anything came back or still runs, and looks at the files beside it.</p></li>
+          </ol>
+          <p class="aside">You get a list of what was removed and what is left for you, such as passwords to change. One button puts everything back.</p>
+        </div>
+      </section>
+
+      <section class="wide limits" id="limits">
+        <h2>What it can’t promise</h2>
+        <dl>
+          <div><dt>Keep your main antivirus on</dt><dd>AshGuard is a second check next to Windows Defender or Malwarebytes. It doesn’t replace them.</dd></div>
+          <div><dt>No scan proves that a PC is clean</dt><dd>It tells you what it found and which files it couldn’t read. It never says that nothing is there.</dd></div>
+          <div><dt>Deep rootkits can hide</dt><dd>AshGuard has no driver of its own, so something that controls the Windows core can stay out of sight.</dd></div>
+          <div><dt>How it is tested</dt><dd>With harmless copies of known tricks and with real, honest mods. It has not been measured against live malware by an independent lab.</dd></div>
+        </dl>
+      </section>
+    </main>
+
+    <footer class="wide"><span>AshGuard, by Ashlight. Windows 10 and 11.</span><nav aria-label="Footer"><a href="./">Ashlight</a><a href="updates.html">What’s new</a><a href="community.html">Community</a></nav></footer>
+    <script type="module" src="ashguard.js?v=0.20.0-my54oo8t"></script>
+  </body>
+</html>

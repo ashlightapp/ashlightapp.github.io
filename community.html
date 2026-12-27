@@ -9,9 +9,9 @@
     <meta property="og:title" content="Ashlight community" />
     <meta property="og:description" content="Suggest a feature for Ashlight or leave a review." />
     <meta property="og:image" content="https://ashlightapp.github.io/assets/icon.png" />
-    <meta name="theme-color" content="#3f4245" />
+    <meta name="theme-color" content="#e9eaeb" />
     <link rel="icon" href="assets/icon.png" />
-    <link rel="stylesheet" href="style.css?v=0.16.1-my3uu34c" />
+    <link rel="stylesheet" href="style.css?v=0.20.0-my54oo8t" />
   </head>
   <body>
     <div class="announce" id="announce" hidden></div>
@@ -20,6 +20,7 @@
       <a class="brand" href="./"><img src="assets/logo.png" alt="" width="24" height="24" />Ashlight</a>
       <nav aria-label="Main">
         <a href="./#features">Features</a>
+        <a class="top-guard" href="ashguard.html">AshGuard</a>
         <a href="updates.html">What’s new</a>
         <a href="community.html" aria-current="page">Community</a>
         <a class="top-get" href="./#download">Download</a>
@@ -27,22 +28,33 @@
     </header>
 
     <main class="page">
-      <div class="page-sky" aria-hidden="true"></div>
       <section class="wrap">
         <h1 class="page-title">What should Ashlight do next?</h1>
-        <form class="card write" id="write">
-          <div class="tabs" role="radiogroup" aria-label="What are you writing?">
-            <label><input type="radio" name="kind" value="Idea" checked />Idea</label>
-            <label><input type="radio" name="kind" value="Review" />Review</label>
+        <div class="talk">
+          <form class="write" id="write">
+            <div class="tabs" role="radiogroup" aria-label="What are you writing?">
+              <label><input type="radio" name="kind" value="Idea" checked />Idea</label>
+              <label><input type="radio" name="kind" value="Problem" />Problem</label>
+              <label><input type="radio" name="kind" value="Review" />Review</label>
+            </div>
+            <div class="stars" id="stars" role="radiogroup" aria-label="Stars" hidden></div>
+            <textarea id="text" rows="6" maxlength="1500" aria-label="What you want to say" placeholder="I wish Ashlight could…"></textarea>
+            <p class="error" id="writeError" role="alert"></p>
+            <div class="write-foot">
+              <p class="meta" id="writeCount">Up to 1500 characters</p>
+              <button class="button blue" type="submit">Continue on GitHub</button>
+            </div>
+          </form>
+          <div class="after">
+            <h2>What happens then</h2>
+            <ol>
+              <li>GitHub opens with your words filled in. You sign in there, not here.</li>
+              <li>You press the green button to post it. Anyone can read it, so leave out private things.</li>
+              <li>Once it’s been read, ideas and reviews show up on this page.</li>
+            </ol>
+            <p><a href="https://github.com/ashlightapp/ashlightapp.github.io/issues">See everything that’s been posted</a></p>
           </div>
-          <div class="stars" id="stars" role="radiogroup" aria-label="Stars" hidden></div>
-          <textarea id="text" rows="4" maxlength="1500" aria-label="Your idea or review" placeholder="I wish Ashlight could…"></textarea>
-          <div class="write-foot">
-            <p class="meta">You sign in with GitHub to post. It’s public, and shows up here once it’s been read.</p>
-            <button class="button dark" type="submit">Sign in and post</button>
-          </div>
-          <p class="error" id="writeError" role="alert"></p>
-        </form>
+        </div>
       </section>
       <section class="wrap" id="ideasPart" hidden><h2>Ideas</h2><ul class="ideas" id="ideas"></ul></section>
       <section class="wrap" id="said" hidden><h2>Reviews</h2><div class="reviews" id="reviews"></div></section>
@@ -53,6 +65,6 @@
       <span class="brand"><img src="assets/logo.png" alt="" width="20" height="20" />Ashlight</span>
       <nav aria-label="Footer"><a href="updates.html">What’s new</a><a href="community.html">Community</a><a href="https://github.com/ashlightapp/ashlightapp.github.io">GitHub</a></nav>
     </footer>
-    <script type="module" src="site.js?v=0.16.1-my3uu34c"></script>
+    <script type="module" src="site.js?v=0.20.0-my54oo8t"></script>
   </body>
 </html>
