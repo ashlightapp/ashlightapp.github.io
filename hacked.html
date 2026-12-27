@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'" />
+    <title>Hacked? What to do now | AshGuard</title>
+    <meta name="description" content="What to do when your PC or an account is hacked, step by step: bad files, stolen Discord or Steam accounts, ransomware, scams, and a list of tips to stay safe." />
+    <meta property="og:title" content="Hacked? What to do now" />
+    <meta property="og:description" content="Step by step help for a hacked PC or account, and a list of tips to stay safe." />
+    <meta name="theme-color" content="#1b1c1f" />
+    <link rel="icon" href="assets/icon.png" />
+    <link rel="stylesheet" href="ashguard.css?v=0.23.0-my5cwkx1" />
+  </head>
+  <body>
+    <header class="bar">
+      <a class="name" href="ashguard.html"><img src="assets/logo.png" alt="" width="22" height="22" />AshGuard</a>
+      <nav aria-label="Main"><a href="#guides">What happened</a><a href="#accounts">Accounts</a><a href="#reinstall">New Windows</a><a href="#scams">Scams</a><a class="keep" href="#tips">Tips</a><a href="#questions">Questions</a></nav>
+    </header>
+
+    <main id="top">
+      <section class="dark first">
+        <div class="wide">
+          <h1>Hacked? Do this first.</h1>
+          <ol>
+            <li><h3>Cut the internet</h3><p>Pull the cable or turn off Wi-Fi on that PC. Nothing more can be sent, and nobody can control it.</p></li>
+            <li><h3>Take another device</h3><p>Your phone is fine. Don’t type passwords on the PC until it is clean.</p></li>
+            <li><h3>Save your email</h3><p>Change that password first and sign out everywhere. Every other account can be reset through it.</p></li>
+            <li><h3>Then the rest</h3><p>Bank, Discord, Steam, Microsoft. New password, sign out everywhere, two-step login on.</p></li>
+          </ol>
+          <p class="aside">Is money involved? Call your bank before anything else.</p>
+        </div>
+      </section>
+
+      <section class="wide" id="guides">
+        <h2>What happened?</h2>
+        <div class="window guide">
+          <div class="side" role="tablist" aria-label="What happened" aria-orientation="vertical">
+            <button role="tab" id="t-file" aria-controls="p-file" aria-selected="true">I opened a bad file</button>
+            <button role="tab" id="t-paste" aria-controls="p-paste" aria-selected="false" tabindex="-1">I pasted a command</button>
+            <button role="tab" id="t-account" aria-controls="p-account" aria-selected="false" tabindex="-1">My account was taken</button>
+            <button role="tab" id="t-discord" aria-controls="p-discord" aria-selected="false" tabindex="-1">Discord sends things by itself</button>
+            <button role="tab" id="t-locked" aria-controls="p-locked" aria-selected="false" tabindex="-1">My files are locked</button>
+            <button role="tab" id="t-remote" aria-controls="p-remote" aria-selected="false" tabindex="-1">Someone controlled my PC</button>
+            <button role="tab" id="t-popup" aria-controls="p-popup" aria-selected="false" tabindex="-1">A page says I have a virus</button>
+            <button role="tab" id="t-mod" aria-controls="p-mod" aria-selected="false" tabindex="-1">I installed a bad mod</button>
+            <button role="tab" id="t-slow" aria-controls="p-slow" aria-selected="false" tabindex="-1">My PC is slow or hot</button>
+            <button role="tab" id="t-money" aria-controls="p-money" aria-selected="false" tabindex="-1">Money or crypto is gone</button>
+            <button role="tab" id="t-alarm" aria-controls="p-alarm" aria-selected="false" tabindex="-1">My antivirus warned me</button>
+          </div>
+          <div class="panes">
+            <article role="tabpanel" id="p-file" aria-labelledby="t-file"><h3>I opened a bad file</h3>
+              <p>You ran a program, a mod or an attachment and now it feels wrong. Many of these steal logins within seconds and then delete themselves, so act even if nothing seems to happen.</p>
+              <ol><li>Cut the internet: pull the cable or turn off Wi-Fi.</li><li>On your phone or another PC, change your email password first, then Discord, Steam, Microsoft and your bank. Choose “sign out everywhere” wherever it is offered.</li><li>Delete the file, and empty the recycle bin.</li><li>Run a Full scan with AshGuard or the antivirus you have. Connect to the internet for it if the antivirus asks.</li><li>Then run a <a href="https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-offline" target="_blank" rel="noopener">Microsoft Defender Offline scan</a>. It restarts the PC and looks before Windows is running, which takes about 15 minutes.</li><li>If anything was found that steals logins or gives someone control, reinstall Windows. That is the only way to be sure.</li></ol></article>
+            <article role="tabpanel" id="p-paste" aria-labelledby="t-paste"><h3>I pasted a command</h3>
+              <p>A website asked you to press Windows + R, paste something and press Enter, “to prove you are human” or to fix an error. That is a trick. The command downloads malware, usually one that steals logins.</p>
+              <ol><li>Cut the internet now.</li><li>On another device, change your passwords, email first, and sign out everywhere.</li><li>Treat every password saved in your browser as stolen, and any crypto wallet on that PC too.</li><li>Run a Full scan, and then a <a href="https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-offline" target="_blank" rel="noopener">Microsoft Defender Offline scan</a>.</li><li>Look through your startup entries and scheduled tasks for anything new. AshGuard lists both under Startup.</li><li>Reinstalling Windows is the safe end to this one, even if the scans find nothing.</li></ol></article>
+            <article role="tabpanel" id="p-account" aria-labelledby="t-account"><h3>My account was taken</h3>
+              <p>Someone changed your password, or things happen that you didn’t do.</p>
+              <ol><li>Start with the email address behind the account. Whoever has your email can reset everything else.</li><li>Try “forgot password” right away, from a device you normally use. Look for an email that says your address was changed: it often has a link to undo it.</li><li>Once you are in: new password, sign out everywhere, two-step login on.</li><li>Check what they may have left behind: a recovery email or phone that isn’t yours, linked apps, and rules in your mailbox that forward or hide mail.</li><li>Can’t get in? Use the official recovery page. The list is <a href="#accounts">further down</a>.</li><li>Scan your PC before you type the new password on it, or it may be stolen again.</li></ol></article>
+            <article role="tabpanel" id="p-discord" aria-labelledby="t-discord"><h3>Discord sends things by itself</h3>
+              <p>Your account posts scams or messages your friends. Someone has your login token, which works without your password or your two-step code.</p>
+              <ol><li>Change your Discord password. That makes the old token useless and signs out everyone, including them.</li><li>Open User Settings, Authorized Apps, and remove everything you don’t know.</li><li>Turn on two-step login, and save the backup codes somewhere that isn’t your PC.</li><li>Tell your friends and servers not to open anything you sent.</li><li>Find out how it was taken: a file you ran, a QR code you scanned, or a website you logged in to. If it was a file, follow “I opened a bad file” too.</li></ol></article>
+            <article role="tabpanel" id="p-locked" aria-labelledby="t-locked"><h3>My files are locked</h3>
+              <p>Your files have a strange ending and a note asks for money. That is ransomware.</p>
+              <ol><li>Disconnect the PC from the internet and from other PCs at once, and pull out USB sticks and backup drives.</li><li>Only if you can’t disconnect it, switch it off.</li><li>Take a photo of the note with your phone. Keep the note and a few locked files, because they show which kind it is.</li><li>Look on <a href="https://www.nomoreransom.org/" target="_blank" rel="noopener">No More Ransom</a>, a project of police and security companies. It tells you which kind you have and whether a free tool can unlock it.</li><li>Police and security agencies advise against paying. You may get nothing back, and may be asked again.</li><li>Reinstall Windows before you put files back from a backup. No tool yet? Keep a copy of the locked files, since one may come later.</li><li>Report it to the police.</li></ol></article>
+            <article role="tabpanel" id="p-remote" aria-labelledby="t-remote"><h3>Someone controlled my PC</h3>
+              <p>You let a caller or a “helper” in with AnyDesk, TeamViewer or something like it, or your mouse moves by itself.</p>
+              <ol><li>Cut the internet. That ends their connection immediately.</li><li>If they saw your bank or you paid, call your bank now, with the number on your card. Ask them to stop or reverse it.</li><li>Paid with gift cards? Contact the company that made the card straight away. Sometimes the money can still be frozen.</li><li>Remove the remote control program. AshGuard lists these under Remote access.</li><li>Change your passwords from another device.</li><li>Run a Full scan. If you don’t know what they did while they were in, reinstall Windows.</li></ol></article>
+            <article role="tabpanel" id="p-popup" aria-labelledby="t-popup"><h3>A page says I have a virus</h3>
+              <p>A loud full-screen warning with a phone number is an advert, not a scan. A website can’t see whether you have a virus.</p>
+              <ol><li>Don’t call, don’t pay, and don’t download anything it offers.</li><li>Close the browser. If it won’t close, press Ctrl + Shift + Esc, choose the browser and press End task.</li><li>When you open it again, don’t restore the old tabs.</li><li>Pop-ups in the corner of your screen? In your browser’s settings, look under notifications and remove websites you don’t know.</li><li>Remove browser extensions you didn’t add.</li><li>Did you call, pay or install something? Then follow “Someone controlled my PC”.</li></ol></article>
+            <article role="tabpanel" id="p-mod" aria-labelledby="t-mod"><h3>I installed a bad mod</h3>
+              <p>A Minecraft mod is a program and can do anything a program can, so take it as seriously as an EXE.</p>
+              <ol><li>Close Minecraft and the launcher.</li><li>On another device, change your Microsoft password and sign out everywhere. If you are locked out, use <a href="https://support.microsoft.com/en-us/accounts-billing/manage/how-to-recover-a-hacked-or-compromised-microsoft-account" target="_blank" rel="noopener">Microsoft’s recovery page</a>.</li><li>Change your Discord password too, because most of these take both.</li><li>Scan every mods folder. Some bad mods copy themselves into your other mods, so check all your launchers.</li><li>Remove all mods and download them again from Modrinth or CurseForge. Your worlds are not programs, so you can keep them.</li><li>Tell the site where you found it, so that it gets taken down.</li></ol></article>
+            <article role="tabpanel" id="p-slow" aria-labelledby="t-slow"><h3>My PC is slow or hot</h3>
+              <p>That is usually not malware. Too little memory, a full disk, dust or an update running are far more common. A hidden miner does look like this, though.</p>
+              <ol><li>Open Task Manager with Ctrl + Shift + Esc and sort by processor, then by graphics card.</li><li>Watch for a while with nothing open. A miner uses a lot all the time, and some stop the moment Task Manager opens.</li><li>If the fans get quiet as soon as you open Task Manager, be suspicious and run a Full scan.</li><li>Look at what starts with Windows and switch off what you don’t need.</li><li>Nothing found? Check free space on your disk, and clean the dust out.</li></ol></article>
+            <article role="tabpanel" id="p-money" aria-labelledby="t-money"><h3>Money or crypto is gone</h3>
+              <p>Speed matters most here.</p>
+              <ol><li>Call your bank with the number on your card. Ask them to block the card and dispute the payment.</li><li>Steam items: cancel trades that are still on hold, and revoke the <a href="https://steamcommunity.com/dev/apikey" target="_blank" rel="noopener">Steam API key</a> if you never made one.</li><li>Crypto: move what is left to a new wallet, made on a clean device. Never reuse the old recovery words.</li><li>Save proof: screenshots, names, addresses, times.</li><li>Report it to the police. Your bank may ask for the report.</li><li>Ignore anyone who offers to get your money back for a fee. That is a second scam, aimed at people who were just robbed.</li></ol></article>
+            <article role="tabpanel" id="p-alarm" aria-labelledby="t-alarm"><h3>My antivirus warned me</h3>
+              <p>A warning means it was found, and often already stopped. It can also be a mistake.</p>
+              <ol><li>Leave the file where the antivirus put it, and don’t open it.</li><li>Read the name. “Trojan”, “Stealer” and “Ransom” are serious. “PUA” is unwanted extras, such as adverts. Names with “Gen”, “ML” or “Heur” are guesses, and wrong more often.</li><li>Ask yourself where it came from. The maker’s own website, or a link in a chat?</li><li>Get a second opinion at <a href="https://www.virustotal.com/" target="_blank" rel="noopener">VirusTotal</a>, which asks dozens of scanners. Don’t upload private files there.</li><li>Did you run it before the warning? Then follow “I opened a bad file”.</li><li>If only AshGuard complains and you know the file, press It is safe. You can tell us about it too.</li></ol></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="wide limits" id="accounts">
+        <h2>Get your accounts back</h2>
+        <p class="aside">These lead to the companies’ own pages. Only they can give an account back. Anyone who offers to do it for money is a scammer.</p>
+        <dl>
+          <div><dt>Email first</dt><dd>Gmail: <a href="https://support.google.com/accounts/answer/6294825" target="_blank" rel="noopener">secure a hacked Google account</a>. Outlook and Hotmail: <a href="https://support.microsoft.com/en-us/accounts-billing/manage/how-to-recover-a-hacked-or-compromised-microsoft-account" target="_blank" rel="noopener">Microsoft’s recovery page</a>. Then look for forwarding rules you didn’t make.</dd></div>
+          <div><dt>Microsoft, Xbox and Minecraft</dt><dd>They share one login. Use <a href="https://support.microsoft.com/en-us/accounts-billing/manage/how-to-recover-a-hacked-or-compromised-microsoft-account" target="_blank" rel="noopener">Microsoft’s recovery page</a>, then choose Sign out everywhere in the security settings. That can take up to 24 hours and doesn’t cover Xbox consoles.</dd></div>
+          <div><dt>Discord</dt><dd>Change the password, then check Authorized Apps. Locked out? <a href="https://support.discord.com/hc/en-us/articles/24160905919511-My-Discord-Account-was-Hacked-or-Compromised" target="_blank" rel="noopener">Discord’s page for hacked accounts</a>. Its staff never write to you in the app about support.</dd></div>
+          <div><dt>Steam</dt><dd><a href="https://help.steampowered.com/en/wizard/HelpWithAccountStolen" target="_blank" rel="noopener">Steam’s page for stolen accounts</a> works even if the email, phone and password were all changed. Under Manage Steam Guard you can sign out every device.</dd></div>
+          <div><dt>Roblox</dt><dd>In Settings, Security, log out of all other sessions. Locked out? <a href="https://en.help.roblox.com/hc/en-us/articles/203313390-My-account-was-hacked-What-do-I-do" target="_blank" rel="noopener">Roblox’s help for hacked accounts</a>. Never give anyone your cookie.</dd></div>
+          <div><dt>Epic Games</dt><dd>Secure the email behind it, then change the password. Locked out? <a href="https://www.epicgames.com/help/en-US/c-Category_EpicAccount/c-AccountSecurity/how-can-i-recover-access-to-my-epic-account-a000091797" target="_blank" rel="noopener">Epic’s recovery page</a>. Logging in through a linked console may still work.</dd></div>
+        </dl>
+      </section>
+
+      <section class="dark" id="reinstall">
+        <div class="wide">
+          <h2>When to start over</h2>
+          <p class="aside">A new Windows is the surest way to get rid of malware. Do it after ransomware, after someone controlled your PC, after something that steals logins, or when a threat keeps coming back.</p>
+          <ol>
+            <li><h3>Save your files</h3><p>Copy photos, documents and game saves to a drive. Leave programs, mods and scripts behind.</p></li>
+            <li><h3>Reset the PC</h3><p>In Settings, open System, Recovery, and press Reset PC. On Windows 10 it is under Update and Security.</p></li>
+            <li><h3>Remove everything</h3><p>Choose Remove everything, then Cloud download, which gets a fresh Windows from Microsoft.</p></li>
+            <li><h3>Update, then log in</h3><p>Install all updates, scan the files you saved, and only then sign in to your accounts.</p></li>
+          </ol>
+          <p class="aside">If Windows asks for a BitLocker key, it is usually in your Microsoft account, under your devices. Look it up before you start. More in <a href="https://support.microsoft.com/en-us/windows/experience/backup-recovery/reset-your-pc" target="_blank" rel="noopener">Microsoft’s guide</a>.</p>
+        </div>
+      </section>
+
+      <section class="wide limits" id="signs">
+        <h2>Is it really malware?</h2>
+        <div class="tiles two">
+          <div class="tile"><h3>Take it seriously</h3><ul class="ticks"><li>Your antivirus is off and won’t turn on again</li><li>Friends get messages you didn’t write</li><li>Emails about logins or password changes that weren’t you</li><li>Files with a new ending that won’t open</li><li>The mouse moves or windows open by themselves</li><li>Your browser opens another search page and keeps changing back</li></ul></div>
+          <div class="tile"><h3>Usually something else</h3><ul class="ticks"><li>One game crashes or stutters</li><li>The PC starts slowly after an update</li><li>A blue screen, which is mostly a driver or memory</li><li>Many entries called svchost.exe, which belong to Windows</li><li>High ping, which is mostly Wi-Fi or your provider</li><li>A website that says you have a virus</li></ul></div>
+        </div>
+      </section>
+
+      <section class="wide limits" id="scams">
+        <h2>Tricks to know</h2>
+        <dl>
+          <div><dt>“Can you test my game?”</dt><dd>A friend, or someone with a friend’s account, sends a game to try. It steals your logins. Ask them in a voice call first.</dd></div>
+          <div><dt>“I reported you by accident”</dt><dd>Then a fake Steam or Discord worker wants to “check” your account. Real staff don’t do that.</dd></div>
+          <div><dt>Free Nitro and gift links</dt><dd>A login page that looks right on an address that is slightly wrong. Scanning a QR code there hands over your account.</dd></div>
+          <div><dt>“Prove you are human”</dt><dd>A real check never asks for Windows + R, PowerShell or pasting a command.</dd></div>
+          <div><dt>Copies of download pages</dt><dd>The first search result can be an advert for a fake site. Check the address, or start from the maker’s own page.</dd></div>
+          <div><dt>Archives with a password</dt><dd>“The password is 1234” is there so that your antivirus can’t look inside.</dd></div>
+          <div><dt>“Turn off your antivirus first”</dt><dd>No honest download needs that. It means the file gets caught.</dd></div>
+          <div><dt>Vote for my team</dt><dd>A page asks you to log in with Steam to vote. The login window is only a picture made to look real.</dd></div>
+        </dl>
+      </section>
+
+      <section class="wide" id="tips">
+        <h2>Tips to stay safe</h2>
+        <p class="aside"><span id="done">Tick off what you have done.</span> Your ticks are saved in this browser only.</p>
+        <div class="tips">
+          <fieldset><legend>Accounts</legend><label><input type="checkbox" data-tip="ac1" /><span>Use a different password for every account. A password manager remembers them for you.</span></label><label><input type="checkbox" data-tip="ac2" /><span>Turn on two-step login for email, Discord, Steam and Microsoft. An app or a passkey is safer than a text message.</span></label><label><input type="checkbox" data-tip="ac3" /><span>Write the backup codes on paper.</span></label><label><input type="checkbox" data-tip="ac4" /><span>Look up your email at <a href="https://haveibeenpwned.com/" target="_blank" rel="noopener">Have I Been Pwned</a> to see which leaks it was in.</span></label><label><input type="checkbox" data-tip="ac5" /><span>Check that the recovery phone and email on your accounts are still yours.</span></label><label><input type="checkbox" data-tip="ac6" /><span>Never share a login code, a cookie or a token. Nobody honest asks for one.</span></label></fieldset>
+          <fieldset><legend>Downloads</legend><label><input type="checkbox" data-tip="do1" /><span>Get programs from the maker’s website, and mods from Modrinth or CurseForge.</span></label><label><input type="checkbox" data-tip="do2" /><span>Show file endings: in Explorer choose View, Show, File name extensions. “photo.png.exe” is a program.</span></label><label><input type="checkbox" data-tip="do3" /><span>Scan a file before you open it. With AshGuard, right-click it.</span></label><label><input type="checkbox" data-tip="do4" /><span>Say no when a program you don’t know asks for admin rights.</span></label><label><input type="checkbox" data-tip="do5" /><span>Never paste a command from a website that you don’t understand.</span></label></fieldset>
+          <fieldset><legend>Your PC</legend><label><input type="checkbox" data-tip="yo1" /><span>Let Windows, your browser and your graphics driver update.</span></label><label><input type="checkbox" data-tip="yo2" /><span>Leave Windows’ antivirus and firewall on.</span></label><label><input type="checkbox" data-tip="yo3" /><span>Remove programs and browser extensions you don’t use.</span></label><label><input type="checkbox" data-tip="yo4" /><span>Turn on Secure Boot in the BIOS, if your PC has it.</span></label><label><input type="checkbox" data-tip="yo5" /><span>Use a PIN or a password, and lock the screen with Windows + L.</span></label></fieldset>
+          <fieldset><legend>Backups</legend><label><input type="checkbox" data-tip="ba1" /><span>Keep two copies of what you can’t replace: one online and one on a drive.</span></label><label><input type="checkbox" data-tip="ba2" /><span>Unplug the backup drive when it is done. Ransomware locks every drive it can reach.</span></label><label><input type="checkbox" data-tip="ba3" /><span>Open one file from your backup now and then, to see that it works.</span></label></fieldset>
+        </div>
+      </section>
+
+      <section class="wide" id="questions">
+        <h2>Questions</h2>
+        <div class="asks">
+          <details><summary>Is changing my password enough?</summary><p>If someone only had your password, yes. If something on your PC took it, clean the PC first or use another device, or they get the new one too. Also sign out everywhere, because a stolen login can keep working after a password change on some websites.</p></details><details><summary>I have two-step login. How did they get in?</summary><p>Malware can copy the proof that you are already logged in, called a token or a cookie. With that, no password and no code is needed. Signing out everywhere makes it useless.</p></details><details><summary>A scan found nothing. Am I safe?</summary><p>Probably, but no scanner finds everything. If you are sure that you ran something bad, trust that more than the scan.</p></details><details><summary>Can malware survive a new Windows?</summary><p>It is very rare. What often happens is that people bring it back, by copying an infected program from the old PC or a USB stick.</p></details><details><summary>Can my other devices catch it?</summary><p>Most malware for Windows stays on that PC. Check USB sticks that were plugged in, and other PCs that share folders with it.</p></details><details><summary>They say they filmed me and want money.</summary><p>That email goes to millions of people. The old password in it comes from a leak. Don’t pay, don’t answer, and change that password if you still use it. If someone really has pictures of you, don’t pay, keep the messages and go to the police. If you are under 18, tell an adult you trust. You are not in trouble.</p></details><details><summary>Should I use two antivirus programs?</summary><p>Only one that is made to be your main one, or they get in each other’s way. AshGuard is made to run next to Windows’ own.</p></details>
+        </div>
+        <p class="aside">Still stuck? <a href="community.html?app=ashguard">Write to us</a>. Tell us what happened and what you tried. Never send passwords or codes.</p>
+      </section>
+    </main>
+
+    <footer class="wide"><span>AshGuard, by Ashlight. Windows 10 and 11.</span><nav aria-label="Footer"><a href="ashguard.html">AshGuard</a><a href="./">Ashlight</a><a href="community.html?app=ashguard">Help</a></nav></footer>
+    <script type="module" src="ashguard.js?v=0.23.0-my5cwkx1"></script>
+  </body>
+</html>
