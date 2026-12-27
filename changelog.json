@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.24.1",
+    "date": "2026-12-27",
+    "notes": "Smoother animations: each page now moves as one piece, handled by the graphics card, and the biggest pages are prepared ahead of time. The setup window is smoother too."
+  },
+  {
     "version": "0.24.0",
     "date": "2026-12-27",
     "notes": "Pages, cards, switches and the menu now move smoothly, and Animations in Customize turns that off. The button rows at the top of Home, Settings and Crosshair are gone, and everything on them is on the page itself. Clicking a song under Played lately no longer sends you to Spotify. Sliders have a plain line."

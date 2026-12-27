@@ -340,21 +340,7 @@ footer a { color: var(--ink-2); text-underline-offset: 4px; }
 button.pad { cursor: pointer; touch-action: manipulation; }
 .pad.now { background: #0078d4; }
 .pad.now span { color: #fff; }
-.xbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; margin-bottom: 20px; }
-.dyes { display: flex; gap: 8px; }
-.dyes label { position: relative; width: 34px; height: 34px; border-radius: 2px; background: var(--dye); box-shadow: 0 6px 14px -8px rgba(20, 22, 26, 0.7); cursor: pointer; transition: transform 200ms var(--ease); }
-.dyes label:has(:checked) { transform: scale(1.24); box-shadow: 0 12px 18px -8px rgba(20, 22, 26, 0.75); }
-.dyes label:has(:focus-visible) { outline: 2px solid var(--ink); outline-offset: 3px; }
-.dyes input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
-.xgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 8px; }
-.xgrid button { display: grid; gap: 4px; padding: 0 0 16px; border: 0; border-radius: 2px; background: #1b1c1f; color: #fff; font: inherit; font-size: 15px; cursor: pointer; transition: background 140ms, transform 200ms var(--ease); }
-.xgrid button:hover { background: #2c2e33; }
-.xgrid button:active { transform: scale(0.97); }
-.xgrid button.got { background: var(--blue); }
-.xgrid canvas { width: 100%; height: 130px; }
-.xgrid small { color: #c3c5c9; font-size: 13px; }
-.xgrid .got small { color: #fff; }
 #xSay { min-height: 1.6em; margin-top: 16px; }
 @media (max-width: 1100px) { .live.more:not(.ink) { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 860px) { .top nav a.top-guard { display: none; } }
-@media (max-width: 460px) { .xgrid { grid-template-columns: 1fr 1fr; } .live.more:not(.ink) { grid-template-columns: 1fr; } .live.more a { min-height: 110px; } .xbar .tabs { width: 100%; } .dyes { gap: 6px; } }
+@media (max-width: 460px) { .live.more:not(.ink) { grid-template-columns: 1fr; } .live.more a { min-height: 110px; } }

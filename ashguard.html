@@ -9,12 +9,12 @@
     <meta property="og:title" content="AshGuard, antivirus for gaming PCs" />
     <meta property="og:description" content="A full antivirus for Windows. It watches files and programs as they appear, scans the whole PC, and gives the reasons for every warning." />
     <meta name="theme-color" content="#1b1c1f" />
-    <link rel="icon" href="assets/icon.png" />
-    <link rel="stylesheet" href="ashguard.css?v=0.24.0-my5zn3m1" />
+    <link rel="icon" href="assets/ashguard-icon.png" />
+    <link rel="stylesheet" href="ashguard.css?v=0.24.1-my6b5w6n" />
   </head>
   <body>
     <header class="bar">
-      <a class="name" href="#top"><img src="assets/logo.png" alt="" width="22" height="22" />AshGuard</a>
+      <a class="name" href="#top"><img src="assets/ashguard-logo.png" alt="" width="22" height="22" />AshGuard</a>
       <nav aria-label="Main"><a href="#checks">What it checks</a><a href="#scans">Scans</a><a href="#removal">Removal</a><a href="#plans">Plans</a><a href="#limits">Limits</a><a class="keep" href="#get">Download</a><a class="keep" href="hacked.html">Hacked?</a><a class="keep" href="./">Ashlight</a></nav>
     </header>
 
@@ -24,7 +24,7 @@
           <h1>Antivirus that shows its reasons.</h1>
           <p>AshGuard watches your PC all the time. It checks files and programs as they appear, stops the bad ones, and scans every drive when you ask. Every warning comes with the reasons behind it, and anything removed can be put back.</p>
           <a class="buy" href="ashguard/AshGuard-Setup.exe" download><strong>Download</strong><span>Free for now.<br />Windows 10 and 11</span></a>
-          <img class="mark" src="assets/logo.png" alt="" />
+          <img class="mark" src="assets/ashguard-logo.png" alt="" />
         </div>
       </section>
 
@@ -33,7 +33,6 @@
         <div class="window">
           <div class="side" role="tablist" aria-label="What AshGuard checks" aria-orientation="vertical">
             <button role="tab" id="t-live" aria-controls="p-live" aria-selected="true">Always on</button>
-            <button role="tab" id="t-mods" aria-controls="p-mods" aria-selected="false" tabindex="-1">Minecraft</button>
             <button role="tab" id="t-files" aria-controls="p-files" aria-selected="false" tabindex="-1">Programs and scripts</button>
             <button role="tab" id="t-start" aria-controls="p-start" aria-selected="false" tabindex="-1">Startup and services</button>
             <button role="tab" id="t-run" aria-controls="p-run" aria-selected="false" tabindex="-1">Running now</button>
@@ -44,13 +43,10 @@
           <div class="panes">
             <article role="tabpanel" id="p-live" aria-labelledby="t-live"><h3>Always on</h3>
               <p>AshGuard sits next to the clock and checks things as they appear. You don’t have to start a scan.</p>
-              <ul><li>New downloads, USB sticks and commands given to PowerShell</li><li>Programs it doesn’t know are held for a moment while it checks them</li><li>Confirmed malware goes to the vault by itself, and you can put it back</li><li>A new startup entry, task or service has the program behind it checked</li><li>A warning when a Windows protection is switched off, or your antivirus is told to skip something</li><li>A harmful command copied from a fake “prove you’re human” page is taken off your clipboard</li><li>A warning when a program swaps a crypto address you copied, or an unknown one uses your camera or microphone</li><li>A trap file for ransomware. If an unknown program changes it, AshGuard tries to pause that program and asks you</li><li>Scans use two processor threads while a game is open, and the real EasyAntiCheat, BattlEye and Vanguard are left alone</li></ul></article>
-            <article role="tabpanel" id="p-mods" aria-labelledby="t-mods"><h3>Minecraft</h3>
-              <p>Mods, resource packs, shader packs, launchers and Java, for 13 launchers including Prism, Modrinth and Lunar.</p>
-              <ul><li>Code that reads your login token and can send it somewhere hidden or temporary</li><li>Mods that download more code and run it, or unlock code packed inside them</li><li>Web addresses that were scrambled to keep them out of sight</li><li>Programs disguised as pictures, and jars packed inside other jars</li><li>Mods that rewrite other mods, as Fractureiser did in 2023</li><li>Start options that load extra code before the game</li></ul></article>
+              <ul><li>New downloads, USB sticks and commands given to PowerShell</li><li>Programs it doesn’t know are held for a moment while it checks them</li><li>Confirmed malware goes to the vault by itself, and you can put it back</li><li>A program that looks dangerous can’t start until you decide, and one that is already open is paused</li><li>It can start with Windows, also on battery, and remembers what still waits for you</li><li>A new startup entry, task or service has the program behind it checked</li><li>A warning when a Windows protection is switched off, or your antivirus is told to skip something</li><li>A harmful command copied from a fake “prove you’re human” page is taken off your clipboard</li><li>A warning when a program swaps a crypto address you copied, or an unknown one uses your camera or microphone</li><li>A trap file for ransomware. If an unknown program changes it, AshGuard tries to pause that program and asks you</li><li>Scans use two processor threads while a game is open, and the real EasyAntiCheat, BattlEye and Vanguard are left alone</li></ul></article>
             <article role="tabpanel" id="p-files" aria-labelledby="t-files"><h3>Programs and scripts</h3>
               <p>EXE and DLL files, drivers, PowerShell and batch scripts, shortcuts, installers, archives and Office macros.</p>
-              <ul><li>Signs of theft aimed at Discord, Steam, Roblox, browser and wallet logins</li><li>Signs of miners, remote control, keyloggers and ransomware</li><li>Commands hidden inside encoded text</li><li>What is packed inside installers, ZIP, RAR, 7z and CAB files, Python programs and Electron apps</li><li>Zip bombs, found by measuring them, without unpacking them to your disk</li><li>Broken signatures, and drivers on Microsoft’s blocklist</li><li>A question to your installed antivirus about files that look odd, if it supports that</li></ul></article>
+              <ul><li>Signs of theft aimed at Discord, Steam, Roblox, browser and wallet logins</li><li>Signs of miners, remote control, keyloggers and ransomware</li><li>Commands hidden inside encoded text</li><li>Game mods and Java files that read your login or download more code</li><li>What is packed inside installers, ZIP, RAR, 7z and CAB files, Python programs and Electron apps</li><li>Zip bombs, found by measuring them, without unpacking them to your disk</li><li>Broken signatures, and drivers on Microsoft’s blocklist</li><li>A question to your installed antivirus about files that look odd, if it supports that</li></ul></article>
             <article role="tabpanel" id="p-start" aria-labelledby="t-start"><h3>Startup and services</h3>
               <p>What starts by itself, along with a check of the program behind it.</p>
               <ul><li>Startup entries and folders, scheduled tasks, services and drivers</li><li>Tasks hidden from Windows’ own task list</li><li>Programs set to open in place of another one</li><li>Commands stored in Windows’ management service (WMI)</li></ul></article>
@@ -136,6 +132,6 @@
     </main>
 
     <footer class="wide"><span>AshGuard, by Ashlight. Windows 10 and 11.</span><nav aria-label="Footer"><a href="./">Ashlight</a><a href="updates.html">What’s new</a><a href="hacked.html">If you’re hacked</a><a href="community.html?app=ashguard">Help</a></nav></footer>
-    <script type="module" src="ashguard.js?v=0.24.0-my5zn3m1"></script>
+    <script type="module" src="ashguard.js?v=0.24.1-my6b5w6n"></script>
   </body>
 </html>

@@ -1,7 +1,7 @@
 {
-  "version": "0.24.0",
+  "version": "0.24.1",
   "file": "Ashlight-Setup.exe",
-  "sha256": "2317bc61b4b535d73ac6b42cbf7c73cb5824ec1d2d71b79f6f08945a56385013",
-  "appSha256": "7e8707934cdb97118eae57b4da954d87a6cd07945774d655021967a37eaa761c",
-  "notes": "Pages, cards, switches and the menu now move smoothly, and Animations in Customize turns that off. The button rows at the top of Home, Settings and Crosshair are gone, and everything on them is on the page itself. Clicking a song under Played lately no longer sends you to Spotify. Sliders have a plain line."
+  "sha256": "4d000bdbfeca497dc9754adeae3a5a17c47f248630fc417069c992e0b3978eae",
+  "appSha256": "064c2e84c1083ec5e457c83e287609137ff196b69a843b94a2f3c317e604a16b",
+  "notes": "Smoother animations: each page now moves as one piece, handled by the graphics card, and the biggest pages are prepared ahead of time. The setup window is smoother too."
 }
