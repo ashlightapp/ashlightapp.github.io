@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.24.2",
+    "date": "2026-12-27",
+    "notes": "A tidier Ashlight. Colour and Crosshair are much shorter, with the fine settings and the drawing board folded until you need them. Settings has no doubled headings, Home has a Start with Windows switch, and all boxes share one heading style."
+  },
+  {
     "version": "0.24.1",
     "date": "2026-12-27",
     "notes": "Smoother animations: each page now moves as one piece, handled by the graphics card, and the biggest pages are prepared ahead of time. The setup window is smoother too."

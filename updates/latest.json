@@ -1,7 +1,7 @@
 {
-  "version": "0.24.1",
+  "version": "0.24.2",
   "file": "Ashlight-Setup.exe",
-  "sha256": "4d000bdbfeca497dc9754adeae3a5a17c47f248630fc417069c992e0b3978eae",
-  "appSha256": "064c2e84c1083ec5e457c83e287609137ff196b69a843b94a2f3c317e604a16b",
-  "notes": "Smoother animations: each page now moves as one piece, handled by the graphics card, and the biggest pages are prepared ahead of time. The setup window is smoother too."
+  "sha256": "1b1823f5a4cef5445f9a40f55b0db30b48badacc8e4a1bd25e47ead00d91e93c",
+  "appSha256": "7542a12eeb983f84a6293f9a7c28f7c662481f59b3723742656b2e7aaaf44704",
+  "notes": "A tidier Ashlight. Colour and Crosshair are much shorter, with the fine settings and the drawing board folded until you need them. Settings has no doubled headings, Home has a Start with Windows switch, and all boxes share one heading style."
 }
