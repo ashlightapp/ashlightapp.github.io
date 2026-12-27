@@ -1,6 +1,6 @@
 {
-  "version": "0.6.2",
+  "version": "0.6.3",
   "file": "AshGuard-Setup.exe",
-  "sha256": "189abec0cba46fbd493c75686f924b13a6d26a77231bbdcb484a077583fdde75",
-  "notes": "AshGuard locks its vault and settings so that other programs can't touch them, which didn't work before. It checks hidden start-up places, entries that were quietly changed, and what changed while it was closed. Removing dangerous files is one click on Home, and it no longer uses more memory the longer it runs."
+  "sha256": "3ba14c83062f9e5346a668c74fde015183549ebd8be28c0799732a0e382f7c9b",
+  "notes": "AshGuard now stops attacks as they happen. When a program starts scrambling your documents, it is paused within moments. New Safe copies can keep your documents and photos in a locked place, so ruined or deleted files can be put back. Blocking dangerous websites is one switch on Home."
 }
