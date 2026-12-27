@@ -10,12 +10,12 @@
     <meta property="og:description" content="A full antivirus for Windows. It watches files and programs as they appear, scans the whole PC, and gives the reasons for every warning." />
     <meta name="theme-color" content="#1b1c1f" />
     <link rel="icon" href="assets/icon.png" />
-    <link rel="stylesheet" href="ashguard.css?v=0.23.0-my5f9tnq" />
+    <link rel="stylesheet" href="ashguard.css?v=0.23.0-my5gs4kx" />
   </head>
   <body>
     <header class="bar">
       <a class="name" href="#top"><img src="assets/logo.png" alt="" width="22" height="22" />AshGuard</a>
-      <nav aria-label="Main"><a href="#checks">What it checks</a><a href="#scans">Scans</a><a href="#removal">Removal</a><a href="#plans">Plans</a><a href="#limits">Limits</a><a class="keep" href="hacked.html">Hacked?</a><a class="keep" href="./">Ashlight</a></nav>
+      <nav aria-label="Main"><a href="#checks">What it checks</a><a href="#scans">Scans</a><a href="#removal">Removal</a><a href="#plans">Plans</a><a href="#limits">Limits</a><a class="keep" href="#get">Download</a><a class="keep" href="hacked.html">Hacked?</a><a class="keep" href="./">Ashlight</a></nav>
     </header>
 
     <main id="top">
@@ -23,7 +23,7 @@
         <div class="wide">
           <h1>Antivirus that shows its reasons.</h1>
           <p>AshGuard watches your PC all the time. It checks files and programs as they appear, stops the bad ones, and scans every drive when you ask. Every warning comes with the reasons behind it, and anything removed can be put back.</p>
-          <a class="buy" href="#plans"><strong>Soon</strong><span>For a day, a month or for good.<br />See the plans.</span></a>
+          <a class="buy" href="ashguard/AshGuard-Setup.exe" download><strong>Download</strong><span>Free for now.<br />Windows 10 and 11</span></a>
           <img class="mark" src="assets/logo.png" alt="" />
         </div>
       </section>
@@ -101,7 +101,18 @@
           <div class="tile" data-plan="month"><h3>Month</h3><p class="price"></p><p>Everything, renewed each month until you cancel.</p></div>
           <div class="tile" data-plan="life"><h3>Lifetime</h3><p class="price"></p><p>Everything, for one payment.</p></div>
         </div>
-        <p class="aside" id="planNote">Not on sale yet. Without a plan, the Basic scan, its results, removal and the vault stay free. A plan adds always-on protection, the daily scan, and the Full, Strict and Custom scans.</p>
+        <p class="aside" id="planNote">Not on sale yet, so everything is free for now. Later, without a plan, the Basic scan, its results, removal and the vault stay free. A plan adds always-on protection, the daily scan, and the Full, Strict and Custom scans.</p>
+      </section>
+
+      <section class="wide" id="get">
+        <h2>Get AshGuard</h2>
+        <p class="aside">Version <span id="getVersion"><a href="ashguard/latest.json">in latest.json</a></span>, for Windows 10 and 11. No account needed.</p>
+        <a class="buy" href="ashguard/AshGuard-Setup.exe" download><strong>Download</strong><span>AshGuard-Setup.exe</span></a>
+        <dl class="getting">
+          <div><dt>Windows may warn you</dt><dd>AshGuard isn’t signed yet, so Windows doesn’t know who made it. If a blue window appears, check the code below first. If it matches, click More info, then Run anyway.</dd></div>
+          <div><dt>Keep your antivirus on</dt><dd>AshGuard runs next to it. If your antivirus warns about the setup, leave it on and <a href="community.html?app=ashguard#support">tell us what it said</a>.</dd></div>
+          <div><dt>Check the file</dt><dd>In PowerShell, run Get-FileHash AshGuard-Setup.exe and compare. SHA-256: <span class="code" id="getHash"><a href="ashguard/latest.json">see latest.json</a></span></dd></div>
+        </dl>
       </section>
 
       <section class="wide" id="help">
@@ -124,6 +135,6 @@
     </main>
 
     <footer class="wide"><span>AshGuard, by Ashlight. Windows 10 and 11.</span><nav aria-label="Footer"><a href="./">Ashlight</a><a href="updates.html">What’s new</a><a href="hacked.html">If you’re hacked</a><a href="community.html?app=ashguard">Help</a></nav></footer>
-    <script type="module" src="ashguard.js?v=0.23.0-my5f9tnq"></script>
+    <script type="module" src="ashguard.js?v=0.23.0-my5gs4kx"></script>
   </body>
 </html>

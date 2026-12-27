@@ -46,9 +46,9 @@ if (document.getElementById("plans")) fetch(SHOP + "/shop").then((r) => (r.ok ? 
     tile.querySelector(".price").textContent = p.price;
     tile.append(Object.assign(document.createElement("a"), { href: `${SHOP}/buy?plan=${encodeURIComponent(p.id)}`, textContent: "Get it" }));
   }
-  document.querySelector(".buy strong").textContent = shop.prices[0]?.price ?? "Plans";
   const note = document.getElementById("planNote");
-  note.textContent = note.textContent.replace("Not on sale yet. ", "Payment is handled by Stripe. ");
+  note.textContent = note.textContent.replace("Not on sale yet, so everything is free for now. Later, without", "Payment is handled by Stripe. Without");
+  document.querySelectorAll(".buy span")[0].textContent = "Free to start. Windows 10 and 11";
 }).catch(() => {});
 
 // The tips list. Ticks stay in this browser.
@@ -70,3 +70,10 @@ if (ticks.length) {
   }
   count();
 }
+
+// The version and the code of the file come from the same place AshGuard updates from.
+if (document.getElementById("get")) fetch("ashguard/latest.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).then((latest) => {
+  if (!latest) return;
+  document.getElementById("getVersion").textContent = latest.version;
+  document.getElementById("getHash").textContent = latest.sha256;
+}).catch(() => {});

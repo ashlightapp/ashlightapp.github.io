@@ -1,0 +1,6 @@
+{
+  "version": "0.5.0",
+  "file": "AshGuard-Setup.exe",
+  "sha256": "d47c02aff12faafe0b43ed149a994d5ca2b2a269dfa4becff35998e62b5698a6",
+  "notes": "It looks inside installers, RAR, 7z and CAB files, Python programs and Electron apps. New startup entries get the program behind them checked, and you hear about it when a Windows protection is switched off."
+}

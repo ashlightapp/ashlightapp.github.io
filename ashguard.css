@@ -132,3 +132,10 @@ footer nav { display: flex; gap: 22px; }
   .dark li::before { margin-bottom: 14px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+
+.getting { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px 48px; margin-top: 48px; }
+.getting dt { font-size: 19px; font-weight: 600; }
+.getting dd { margin-top: 6px; color: var(--ink-2); }
+.code { font-family: Consolas, monospace; font-size: 14px; overflow-wrap: anywhere; }
+@media (max-width: 480px) { .bar { padding-inline: 16px 6px; } .bar nav a { padding-inline: 9px; } .buy { gap: 16px; padding-inline: 18px; } .buy strong { font-size: 36px; } }
+@media (max-width: 380px) { .bar { font-size: 14px; } .bar nav a { padding-inline: 7px; } }
