@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://ashlightapp.github.io/sitemap.xml

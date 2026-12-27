@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'" />
+    <title>Free tools for gamers</title>
+    <meta name="description" content="Convert your sensitivity, find your frame limit, and test your reaction time and mouse. Free, and nothing leaves your browser." />
+    <meta property="og:title" content="Free tools for gamers" />
+    <meta property="og:description" content="Convert your sensitivity, find your frame limit, and test your reaction time and mouse. Free, and nothing leaves your browser." />
+    <meta property="og:image" content="https://ashlightapp.github.io/assets/icon.png" />
+    <meta name="theme-color" content="#e9eaeb" />
+    <meta property="og:url" content="https://ashlightapp.github.io/tools.html" />
+    <link rel="icon" href="assets/icon.png" />
+    <link rel="stylesheet" href="style.css?v=0.23.0-my5f9tnq" />
+  </head>
+  <body>
+    <div class="announce" id="announce" hidden></div>
+
+    <header class="top" id="top">
+      <a class="brand" href="./"><img src="assets/logo.png" alt="" width="24" height="24" />Ashlight</a>
+      <nav aria-label="Main">
+        <a href="./#features">Features</a>
+        <a class="top-guard" href="crosshairs.html">Crosshairs</a>
+        <a class="top-guard" href="tools.html" aria-current="page">Tools</a>
+        <a class="top-guard" href="guides.html">Guides</a>
+        <a class="top-guard" href="ashguard.html">AshGuard</a>
+        <a href="updates.html">What’s new</a>
+        <a href="community.html">Help</a>
+        <a class="top-get" href="./#download">Download</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="wrap">
+        <h1 class="page-title">Small tools, right here</h1>
+        <p class="lead">They run in your browser and send nothing anywhere.</p>
+        <div class="inside">
+          <div class="index">
+            <nav aria-label="On this page" id="index">
+              <a href="#sens">Sensitivity</a>
+              <a href="#turn">Turn distance</a>
+              <a href="#limit">Frame limit</a>
+              <a href="#react">Reaction time</a>
+              <a href="#mouse">Mouse updates</a>
+              <a href="#wait">Download time</a>
+            </nav>
+          </div>
+          <div class="groups">
+          <article class="group reveal tool" id="sens">
+            <h2 class="g-title">Sensitivity</h2>
+            <p>Bring your aim from one game to another.</p>
+            <div class="pair"><label>From<select id="sFrom"></select></label><label>To<select id="sTo"></select></label><label>Sensitivity<input id="sValue" inputmode="decimal" value="1" /></label><label>Mouse DPI<input id="sDpi" inputmode="decimal" value="800" /></label></div>
+            <div class="answer" aria-live="polite"><b id="sOut"></b><span id="sSay"></span><button type="button" class="button" id="sCopy">Copy</button></div>
+          </article>
+          <article class="group reveal tool" id="turn">
+            <h2 class="g-title">Turn distance</h2>
+            <p>Know how far you want to move the mouse for a full turn? This gives the sensitivity for every game.</p>
+            <div class="pair"><label>Centimetres for a full turn<input id="tCm" inputmode="decimal" value="35" /></label><label>Mouse DPI<input id="tDpi" inputmode="decimal" value="800" /></label></div>
+            <dl class="each" id="tOut"></dl>
+          </article>
+          <article class="group reveal tool" id="limit">
+            <h2 class="g-title">Frame limit</h2>
+            <p>A limit just under your refresh rate keeps G-SYNC and FreeSync working and the delay low.</p>
+            <div class="pair"><label>Refresh rate in Hz<input id="lHz" inputmode="decimal" value="144" /></label><div class="holds"><button type="button" class="button" id="lFind">Measure mine</button></div></div>
+            <div class="answer" aria-live="polite"><b id="lOut"></b><span id="lSay"></span></div>
+          </article>
+          <article class="group reveal tool" id="react">
+            <h2 class="g-title">Reaction time</h2>
+            <p>Wait for blue, then click. Five tries, and the middle one counts.</p>
+            <button type="button" class="pad" id="rPad"><b>Click to start</b><span>Your screen and mouse are part of the time too</span></button>
+          </article>
+          <article class="group reveal tool" id="mouse">
+            <h2 class="g-title">Mouse updates</h2>
+            <p>How often your mouse reports its place. Move it in quick circles inside the box.</p>
+            <div class="pad" id="mPad"><b id="mOut">Move here</b><span id="mSay">A 1000 Hz mouse gets close to 1000</span></div>
+          </article>
+          <article class="group reveal tool" id="wait">
+            <h2 class="g-title">Download time</h2>
+            <p>How long that game will take.</p>
+            <div class="pair"><label>Size in GB<input id="wSize" inputmode="decimal" value="100" /></label><label>Your speed in Mbps<input id="wSpeed" inputmode="decimal" value="100" /></label></div>
+            <div class="answer" aria-live="polite"><b id="wOut"></b><span>Launchers show MB a second, which is Mbps divided by 8.</span></div>
+          </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="wrap">
+      <span class="brand"><img src="assets/logo.png" alt="" width="20" height="20" />Ashlight</span>
+      <nav aria-label="Footer"><a href="crosshairs.html">Crosshairs</a><a href="tools.html">Tools</a><a href="guides.html">Guides</a><a href="ashguard.html">AshGuard</a><a href="updates.html">What’s new</a><a href="community.html">Help</a></nav>
+    </footer>
+    <script type="module" src="site.js?v=0.23.0-my5f9tnq"></script>
+  </body>
+</html>

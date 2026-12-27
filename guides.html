@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'" />
+    <title>Guides for smoother games</title>
+    <meta name="description" content="More frames, less input delay, a better picture and steadier aim, in plain words." />
+    <meta property="og:title" content="Guides for smoother games" />
+    <meta property="og:description" content="More frames, less input delay, a better picture and steadier aim, in plain words." />
+    <meta property="og:image" content="https://ashlightapp.github.io/assets/icon.png" />
+    <meta name="theme-color" content="#e9eaeb" />
+    <meta property="og:url" content="https://ashlightapp.github.io/guides.html" />
+    <link rel="icon" href="assets/icon.png" />
+    <link rel="stylesheet" href="style.css?v=0.23.0-my5f9tnq" />
+  </head>
+  <body>
+    <div class="announce" id="announce" hidden></div>
+
+    <header class="top" id="top">
+      <a class="brand" href="./"><img src="assets/logo.png" alt="" width="24" height="24" />Ashlight</a>
+      <nav aria-label="Main">
+        <a href="./#features">Features</a>
+        <a class="top-guard" href="crosshairs.html">Crosshairs</a>
+        <a class="top-guard" href="tools.html">Tools</a>
+        <a class="top-guard" href="guides.html" aria-current="page">Guides</a>
+        <a class="top-guard" href="ashguard.html">AshGuard</a>
+        <a href="updates.html">What’s new</a>
+        <a href="community.html">Help</a>
+        <a class="top-get" href="./#download">Download</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="wrap">
+        <h1 class="page-title">Play better on the PC you have</h1>
+        <p class="lead">Plain guides that need nothing you have to buy. Change one thing at a time, so you know what helped.</p>
+        <div class="inside">
+          <div class="index">
+            <nav aria-label="On this page" id="index">
+              <a href="#fps">More frames</a>
+              <a href="#delay">Input delay</a>
+              <a href="#monitor">Monitor</a>
+              <a href="#ping">Lag</a>
+              <a href="#aim">Aim</a>
+              <a href="#sound">Sound</a>
+              <a href="#fix">Ashlight help</a>
+            </nav>
+          </div>
+          <div class="groups">
+          <article class="group reveal" id="fps">
+            <h2 class="g-title">More frames</h2>
+            <p>Start at the top. The first few give the most.</p>
+            <dl>
+              <div><dt>Turn these down first</dt><dd>Shadows, reflections, ray tracing, volumetric fog and anti-aliasing cost the most and help you the least in a fight.</dd></div>
+              <div><dt>Try upscaling</dt><dd>DLSS, FSR or XeSS on Quality draws fewer pixels and fills in the rest. Few settings give back this much.</dd></div>
+              <div><dt>Find what holds you back</dt><dd>Lower the resolution. If your frames barely change, your processor is the limit, so lower view distance, crowds and physics instead.</dd></div>
+              <div><dt>Plug in the laptop</dt><dd>On battery most laptops run far slower. Use the charger and the fastest power mode.</dd></div>
+              <div><dt>Close the heavy ones</dt><dd>Browsers with many tabs, recorders and other launchers take memory and processor time. Ashlight’s Performance page shows which use the most.</dd></div>
+              <div><dt>Update the graphics driver</dt><dd>Get it from NVIDIA, AMD or Intel themselves. Never from a driver updater you saw in an advert.</dd></div>
+              <div><dt>Check the memory’s speed</dt><dd>In the BIOS, turn on XMP or EXPO. Without it, fast memory often runs at its slow standard speed.</dd></div>
+              <div><dt>Keep it cool</dt><dd>A hot PC slows itself down. Clean the dust filters, and give a laptop room to breathe underneath.</dd></div>
+            </dl>
+          </article>
+          <article class="group reveal" id="delay">
+            <h2 class="g-title">Less input delay</h2>
+            <p>The time between your hand and your screen.</p>
+            <dl>
+              <div><dt>Use your full refresh rate</dt><dd>Windows often picks 60 Hz after a cable or driver change. Check it under Display in Ashlight, or in Windows’ advanced display settings.</dd></div>
+              <div><dt>Turn on Reflex or Anti-Lag</dt><dd>If the game has NVIDIA Reflex, switch it on. It keeps frames from waiting in a queue.</dd></div>
+              <div><dt>Stay just under your refresh rate</dt><dd>With G-SYNC or FreeSync, a limit a few frames below it feels the smoothest. <a href="tools.html#limit">Work out yours</a>.</dd></div>
+              <div><dt>V-Sync</dt><dd>On its own it adds delay. Leave it off, unless you use it together with G-SYNC or FreeSync and a frame limit.</dd></div>
+              <div><dt>Turn off frame generation</dt><dd>It makes more pictures but not faster reactions. Fine for a story game, wrong for a shooter.</dd></div>
+              <div><dt>Use a cable for mouse and internet</dt><dd>Or a wireless mouse with its own receiver close by. Bluetooth is the slow one.</dd></div>
+            </dl>
+          </article>
+          <article class="group reveal" id="monitor">
+            <h2 class="g-title">Set up your monitor</h2>
+            <p>Five minutes, once, and every game looks better.</p>
+            <dl>
+              <div><dt>Pick the right port</dt><dd>Use DisplayPort if you have it, plugged into the graphics card and not the motherboard.</dd></div>
+              <div><dt>Game or standard mode</dt><dd>Most monitors ship in a bright shop mode. Start from the standard one, then change brightness to suit your room.</dd></div>
+              <div><dt>Overdrive in the middle</dt><dd>The highest setting often leaves bright trails behind moving things. The middle one is usually right.</dd></div>
+              <div><dt>See into dark corners</dt><dd>Raise Shadows in Ashlight a little before you raise brightness. Dark places open up and bright ones stay as they were.</dd></div>
+              <div><dt>Warmer at night</dt><dd>Lower blue light in the evening is easier to look at. Ashlight’s warmth slider does it for the whole screen.</dd></div>
+              <div><dt>Stretched 4:3</dt><dd>It makes enemies look wider and shows less at the sides. It’s taste, not an advantage everyone gets.</dd></div>
+            </dl>
+          </article>
+          <article class="group reveal" id="ping">
+            <h2 class="g-title">Lag and lost packets</h2>
+            <p>High ping and low frames feel alike and have different cures.</p>
+            <dl>
+              <div><dt>Find out which it is</dt><dd>If the picture stutters while you stand still, it’s your PC. If other players jump about, it’s the connection.</dd></div>
+              <div><dt>Use a cable</dt><dd>Wi-Fi drops packets when others are busy on it. If you can’t, use 5 GHz or 6 GHz and move closer.</dd></div>
+              <div><dt>Pick the nearest server</dt><dd>Distance is most of your ping, and no setting on your PC can shorten it.</dd></div>
+              <div><dt>Stop uploads</dt><dd>Cloud backups and streams fill the way out, and your moves wait behind them. Pause them while you play.</dd></div>
+              <div><dt>Test before you blame</dt><dd>Ashlight’s connection tool shows delay, jitter and lost packets. Run it while the game feels bad.</dd></div>
+              <div><dt>Restart the router</dt><dd>Once in a while it does help. If evenings are always bad, tell your provider and show them the numbers.</dd></div>
+            </dl>
+          </article>
+          <article class="group reveal" id="aim">
+            <h2 class="g-title">Aim that stays put</h2>
+            <p>Small habits that matter more than gear.</p>
+            <dl>
+              <div><dt>Keep one sensitivity</dt><dd>Changing it every bad day starts you over. <a href="tools.html#sens">Bring it along to every game</a>.</dd></div>
+              <div><dt>Turn off pointer precision</dt><dd>In Windows’ mouse settings, switch off Enhance pointer precision, so the same move always turns you as far.</dd></div>
+              <div><dt>A common place to start</dt><dd>Many shooter players need 25 to 50 cm of mouse for a full turn. Pick something in there and stay with it for two weeks.</dd></div>
+              <div><dt>Small, still crosshair</dt><dd>One you can see on every wall, and that doesn’t cover the head you aim at. <a href="crosshairs.html">Take one here</a>.</dd></div>
+              <div><dt>Aim where they will be</dt><dd>Keep the crosshair at head height and at the edge of the next corner. Then there’s less left to aim.</dd></div>
+              <div><dt>Take breaks</dt><dd>Ten minutes each hour. Tired hands and eyes miss first.</dd></div>
+            </dl>
+          </article>
+          <article class="group reveal" id="sound">
+            <h2 class="g-title">Hear more</h2>
+            <p>Footsteps are information.</p>
+            <dl>
+              <div><dt>One surround, not two</dt><dd>Turn on the game’s headphone mode or Windows’ spatial sound, never both.</dd></div>
+              <div><dt>Night mode for quiet steps</dt><dd>If the game has a night or low range setting, it lifts quiet sounds and holds back explosions.</dd></div>
+              <div><dt>Lower the rest</dt><dd>Ashlight’s mixer gives each program its own volume, so voice and music can sit under the game.</dd></div>
+              <div><dt>Check left and right</dt><dd>The headphone test in Ashlight tells you if yours are the wrong way round.</dd></div>
+            </dl>
+          </article>
+          <article class="group reveal" id="fix">
+            <h2 class="g-title">When Ashlight doesn’t do what you expect</h2>
+            <p>The answers people need most.</p>
+            <dl>
+              <div><dt>The pop-out or crosshair doesn’t show</dt><dd>Set the game to borderless window. In true full screen nothing can sit on top.</dd></div>
+              <div><dt>Clicks go through the pop-out</dt><dd>That’s Let clicks through. Turn it off on the Music page to move the pop-out or press its buttons.</dd></div>
+              <div><dt>The words are early or late</dt><dd>Use plus and minus next to the lyrics. Some songs have no timed lyrics at all.</dd></div>
+              <div><dt>My monitor’s brightness won’t move</dt><dd>Look in the monitor’s own menu for DDC/CI and turn it on. A few monitors and most laptop screens don’t have it.</dd></div>
+              <div><dt>Friends see my crosshair on stream</dt><dd>Under Display, turn on Hide overlays from recordings.</dd></div>
+              <div><dt>I want my old settings back</dt><dd>Ashlight saves backups as you go. Pick an earlier one on the Configs page.</dd></div>
+              <div><dt>A setup for a friend</dt><dd>Copy your setup as one line of text on the Configs page, and send that.</dd></div>
+              <div><dt>Something else</dt><dd><a href="community.html#support">Ask us</a>. Say what you did, what you expected and what happened.</dd></div>
+            </dl>
+          </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="wrap">
+      <span class="brand"><img src="assets/logo.png" alt="" width="20" height="20" />Ashlight</span>
+      <nav aria-label="Footer"><a href="crosshairs.html">Crosshairs</a><a href="tools.html">Tools</a><a href="guides.html">Guides</a><a href="ashguard.html">AshGuard</a><a href="updates.html">What’s new</a><a href="community.html">Help</a></nav>
+    </footer>
+    <script type="module" src="site.js?v=0.23.0-my5f9tnq"></script>
+  </body>
+</html>
