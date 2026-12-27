@@ -1,9 +1,9 @@
 {
-  "version": "0.20.0",
+  "version": "0.21.0",
   "file": "Ashlight-Setup.exe",
-  "sha256": "d68fb9f3e24f499a1e6cc68c0aa525e11e59277bdfd8a638ae469bb2ad5f0f16",
-  "appSha256": "017903f1dc70fc423bda71d1df93a9efbd26dce50920b65cb9ae5cb6fcbf1e1c",
+  "sha256": "4a4c5a18f758fc6711c48348c55ca7d57aa8f5f442921ec53bf27f0c460d9d9d",
+  "appSha256": "d27df78ed29cebd5bf6187bd4fcc22ab4d32cb1d07a0592529a3c5bf03249637",
   "portable": "Ashlight-Portable.zip",
-  "portableSha256": "7c90773aa49b76c6151c5f8a7425c93be867b507f6b3da8c0037ce51377e380d",
-  "notes": "Go back to a song you played lately with one click. Change the volume of your player on the Music page, or of each program under Sound. Set your monitor's brightness, contrast, size and refresh rate under Display. PC usage shows what your PC is busy with and what is using the most. New tools: a timer, a colour picker and a note. Put your own picture on your Discord card. Cleaning, privacy and the safety check are no longer part of Ashlight."
+  "portableSha256": "a3fc7f4ec1a9468a3d94f9e08a91fa86899ac5b589addddf33e922d7b8895bf9",
+  "notes": "The crosshair is back, with over 30 ready-made ones. Draw your own crosshair as pixel art, square by square. Keep the crosshairs you like under Mine. Potato mode is back for NVIDIA cards. Search is back above the menu. Tidier Colour, Pop-out and Potato mode pages."
 }

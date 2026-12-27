@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.21.0",
+    "date": "2026-12-27",
+    "notes": "The crosshair is back, with over 30 ready-made ones. Draw your own crosshair as pixel art, square by square. Keep the crosshairs you like under Mine. Potato mode is back for NVIDIA cards. Search is back above the menu. Tidier Colour, Pop-out and Potato mode pages."
+  },
+  {
     "version": "0.20.0",
     "date": "2026-12-27",
     "notes": "Go back to a song you played lately with one click. Change the volume of your player on the Music page, or of each program under Sound. Set your monitor's brightness, contrast, size and refresh rate under Display. PC usage shows what your PC is busy with and what is using the most. New tools: a timer, a colour picker and a note. Put your own picture on your Discord card. Cleaning, privacy and the safety check are no longer part of Ashlight."
