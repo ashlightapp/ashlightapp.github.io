@@ -36,7 +36,7 @@ tabs.forEach((tab, i) => {
   });
 });
 
-// Prices come from the shop itself, so this page can never show an old one. Until it opens, the page says so.
+// Once the shop is open, the prices come from it, so this page always shows what is charged.
 const SHOP = location.hostname === "127.0.0.1" ? "http://127.0.0.1:8093" : "https://app-804a9dc99f9869a8.up.railway.app";
 if (document.getElementById("plans")) fetch(SHOP + "/shop").then((r) => (r.ok ? r.json() : null)).then((shop) => {
   if (!shop?.open) return;
@@ -47,7 +47,7 @@ if (document.getElementById("plans")) fetch(SHOP + "/shop").then((r) => (r.ok ? 
     tile.append(Object.assign(document.createElement("a"), { href: `${SHOP}/buy?plan=${encodeURIComponent(p.id)}`, textContent: "Get it" }));
   }
   const note = document.getElementById("planNote");
-  note.textContent = note.textContent.replace("Not on sale yet, so everything is free for now. Later, without", "Payment is handled by Stripe. Without");
+  note.textContent = note.textContent.replace("Not on sale yet, so everything is free for now.", "Payment is handled by Stripe.").replace("Later, without", "Without");
   document.querySelectorAll(".buy span")[0].textContent = "Free to start. Windows 10 and 11";
 }).catch(() => {});
 

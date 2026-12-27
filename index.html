@@ -11,7 +11,7 @@
     <meta property="og:image" content="https://ashlightapp.github.io/assets/icon.png" />
     <meta name="theme-color" content="#e9eaeb" />
     <link rel="icon" href="assets/icon.png" />
-    <link rel="stylesheet" href="style.css?v=0.23.0-my5gs4kx" />
+    <link rel="stylesheet" href="style.css?v=0.24.0-my5zn3m1" />
   </head>
   <body>
     <div class="announce" id="announce" hidden></div>
@@ -38,7 +38,6 @@
             <p>Colour, music and small tools in one free app. Close it and your screen goes back to how it was.</p>
             <div class="get">
               <a class="button blue" id="heroButton" href="updates/Ashlight-Setup.exe" download><svg viewBox="0 0 24 24" aria-hidden="true"><path class="arrow" d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5" /><path d="M5 19.500h14" /></svg>Download for Windows</a>
-              <a class="button" data-portable href="updates/Ashlight-Portable.zip" download>Portable</a>
             </div>
           </div>
           <nav class="live" aria-label="What’s inside">
@@ -141,6 +140,7 @@
           <details class="reveal"><summary>Can I get banned for using it?</summary><p>Ashlight draws on top of the screen and never opens or changes a running game. Still, each game sets its own rules about overlays, and nobody can promise what an anti-cheat will do. Check the rules before you play online.</p></details>
           <details class="reveal"><summary>What happens when I close it?</summary><p>Your colours go back to normal, the pop-out leaves the screen, and anything Ashlight switched on in Windows is switched back.</p></details>
           <details class="reveal"><summary>My antivirus warns me about it</summary><p>Ashlight is new, few people have it and it isn’t signed, so some antivirus programs guess that it’s risky. Leave your antivirus on. Check that you got the file from this page and that its code matches the one under the download button. Then you can <a href="community.html#support">tell us which antivirus and what it said</a>, so we can report the mistake to its maker.</p></details>
+          <details class="reveal"><summary>I have the old portable version</summary><p>There is no portable version any more. In your copy, open Configs and copy your setup as text. Install Ashlight with the setup, paste that text there, and delete the old folder.</p></details>
           <details class="reveal"><summary>How do updates work?</summary><p>Ashlight fetches a new version in the background and checks it against the published code. When a new version is out, Ashlight asks you to update before you carry on, which takes one click and a few seconds. Your settings stay. If anything goes wrong, the version you had is put back.</p></details>
         </div>
       </section>
@@ -152,12 +152,11 @@
             <p class="meta" id="dlMeta">Windows 10 and 11</p>
             <div class="get">
               <a class="button blue" id="dlButton" href="updates/Ashlight-Setup.exe" download><svg viewBox="0 0 24 24" aria-hidden="true"><path class="arrow" d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5" /><path d="M5 19.500h14" /></svg>Download setup</a>
-              <a class="button" id="dlPortable" data-portable href="updates/Ashlight-Portable.zip" download>Download portable</a>
             </div>
             <p class="elsewhere" id="dlElsewhere" hidden>Ashlight runs on Windows. Open this page on your PC to get it.</p>
           </div>
           <div class="check">
-            <p>Free, with no account. Portable needs no install: unzip it anywhere, even on a USB stick, and it keeps its settings beside itself.</p>
+            <p>Free, with no account. The setup takes a few seconds, and Ashlight updates itself from then on.</p>
             <details>
               <summary>Check the setup file</summary>
               <p>Run this in PowerShell from its folder and compare:</p>
@@ -179,6 +178,6 @@
       <span class="brand"><img src="assets/logo.png" alt="" width="20" height="20" />Ashlight</span>
       <nav aria-label="Footer"><a href="crosshairs.html">Crosshairs</a><a href="tools.html">Tools</a><a href="guides.html">Guides</a><a href="ashguard.html">AshGuard</a><a href="updates.html">What’s new</a><a href="community.html">Help</a></nav>
     </footer>
-    <script type="module" src="site.js?v=0.23.0-my5gs4kx"></script>
+    <script type="module" src="site.js?v=0.24.0-my5zn3m1"></script>
   </body>
 </html>

@@ -10,7 +10,7 @@
     <meta property="og:description" content="A full antivirus for Windows. It watches files and programs as they appear, scans the whole PC, and gives the reasons for every warning." />
     <meta name="theme-color" content="#1b1c1f" />
     <link rel="icon" href="assets/icon.png" />
-    <link rel="stylesheet" href="ashguard.css?v=0.23.0-my5gs4kx" />
+    <link rel="stylesheet" href="ashguard.css?v=0.24.0-my5zn3m1" />
   </head>
   <body>
     <header class="bar">
@@ -44,7 +44,7 @@
           <div class="panes">
             <article role="tabpanel" id="p-live" aria-labelledby="t-live"><h3>Always on</h3>
               <p>AshGuard sits next to the clock and checks things as they appear. You don’t have to start a scan.</p>
-              <ul><li>New downloads, USB sticks and commands given to PowerShell</li><li>Programs it doesn’t know are held for a moment while it checks them</li><li>Confirmed malware goes to the vault by itself, and you can put it back</li><li>A new startup entry, task or service has the program behind it checked</li><li>A warning when a Windows protection is switched off, or your antivirus is told to skip something</li><li>A trap file for ransomware. If an unknown program changes it, AshGuard tries to pause that program and asks you</li><li>Scans use two processor threads while a game is open</li></ul></article>
+              <ul><li>New downloads, USB sticks and commands given to PowerShell</li><li>Programs it doesn’t know are held for a moment while it checks them</li><li>Confirmed malware goes to the vault by itself, and you can put it back</li><li>A new startup entry, task or service has the program behind it checked</li><li>A warning when a Windows protection is switched off, or your antivirus is told to skip something</li><li>A harmful command copied from a fake “prove you’re human” page is taken off your clipboard</li><li>A warning when a program swaps a crypto address you copied, or an unknown one uses your camera or microphone</li><li>A trap file for ransomware. If an unknown program changes it, AshGuard tries to pause that program and asks you</li><li>Scans use two processor threads while a game is open, and the real EasyAntiCheat, BattlEye and Vanguard are left alone</li></ul></article>
             <article role="tabpanel" id="p-mods" aria-labelledby="t-mods"><h3>Minecraft</h3>
               <p>Mods, resource packs, shader packs, launchers and Java, for 13 launchers including Prism, Modrinth and Lunar.</p>
               <ul><li>Code that reads your login token and can send it somewhere hidden or temporary</li><li>Mods that download more code and run it, or unlock code packed inside them</li><li>Web addresses that were scrambled to keep them out of sight</li><li>Programs disguised as pictures, and jars packed inside other jars</li><li>Mods that rewrite other mods, as Fractureiser did in 2023</li><li>Start options that load extra code before the game</li></ul></article>
@@ -97,11 +97,12 @@
       <section class="wide" id="plans">
         <h2>Plans</h2>
         <div class="tiles plans">
-          <div class="tile" data-plan="day"><h3>Day</h3><p class="price"></p><p>Everything for 24 hours from when you first use it. It doesn’t renew.</p></div>
-          <div class="tile" data-plan="month"><h3>Month</h3><p class="price"></p><p>Everything, renewed each month until you cancel.</p></div>
-          <div class="tile" data-plan="life"><h3>Lifetime</h3><p class="price"></p><p>Everything, for one payment.</p></div>
+          <div class="tile" data-plan="day"><h3>Day</h3><p class="price">$1.49</p><p>For one quick clean-up, on 1 PC.</p></div>
+          <div class="tile" data-plan="d14"><h3>14 days</h3><p class="price">$4.99</p><p>Two weeks of everything, on 1 PC.</p></div>
+          <div class="tile" data-plan="d30"><h3>30 days</h3><p class="price">$7.99</p><p>A full month of everything, on 2 PCs.</p></div>
+          <div class="tile" data-plan="life"><h3>Lifetime</h3><p class="price">$24.99</p><p>Pay once and keep it, updates included, on 3 PCs.</p></div>
         </div>
-        <p class="aside" id="planNote">Not on sale yet, so everything is free for now. Later, without a plan, the Basic scan, its results, removal and the vault stay free. A plan adds always-on protection, the daily scan, and the Full, Strict and Custom scans.</p>
+        <p class="aside" id="planNote">Not on sale yet, so everything is free for now. Every plan is a single payment that starts when you first use it, and nothing renews by itself. Later, without a plan, the Basic scan, its results, removal and the vault stay free. A plan adds always-on protection, the daily scan, and the Full, Strict and Custom scans.</p>
       </section>
 
       <section class="wide" id="get">
@@ -135,6 +136,6 @@
     </main>
 
     <footer class="wide"><span>AshGuard, by Ashlight. Windows 10 and 11.</span><nav aria-label="Footer"><a href="./">Ashlight</a><a href="updates.html">What’s new</a><a href="hacked.html">If you’re hacked</a><a href="community.html?app=ashguard">Help</a></nav></footer>
-    <script type="module" src="ashguard.js?v=0.23.0-my5gs4kx"></script>
+    <script type="module" src="ashguard.js?v=0.24.0-my5zn3m1"></script>
   </body>
 </html>

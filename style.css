@@ -141,7 +141,7 @@ h1 { font-size: clamp(44px, 6.4vw, 88px); }
 .review { padding: 26px; border-radius: 2px; background: var(--white); box-shadow: var(--lift); }
 .review p { white-space: pre-line; overflow-wrap: anywhere; }
 .review footer { display: block; margin: 14px 0 0; padding: 0; color: var(--ink-2); font-size: 15px; }
-.star-row { margin-bottom: 10px; letter-spacing: 2px; }
+.star-row { margin-bottom: 10px; color: #f5b301; letter-spacing: 2px; }
 .asked { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 32px 56px; align-items: start; }
 .asked h2 { font-size: 40px; }
 .qa { display: grid; gap: 10px; }
@@ -208,7 +208,7 @@ code { font: 400 13px/1.5 var(--mono); overflow-wrap: anywhere; }
 .tabs label:has(:focus-visible), .stars label:has(:focus-visible) { outline: 2px solid var(--ink); outline-offset: 2px; }
 .stars { display: flex; gap: 4px; }
 .stars svg { display: block; width: 34px; height: 34px; fill: rgba(23, 24, 26, 0.16); transition: fill 160ms, transform 300ms var(--ease); }
-.stars .on svg { fill: var(--ink); }
+.stars .on svg { fill: #f5b301; }
 .stars label:hover svg { transform: scale(1.12); }
 .write textarea { width: 100%; padding: 16px 18px; border: 0; border-radius: 2px; background: var(--soft); color: var(--ink); font: inherit; resize: vertical; }
 .write textarea::placeholder { color: var(--ink-2); }

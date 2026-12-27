@@ -1,9 +1,7 @@
 {
-  "version": "0.23.0",
+  "version": "0.24.0",
   "file": "Ashlight-Setup.exe",
-  "sha256": "b3525e861f06c6d14ca0c70c198a4142d57942266e198f6f250035961e06afa7",
-  "appSha256": "d95e4cc4407151c12a741ad33f8782e2af15aa4e3637bc1fd7beb495c2427b09",
-  "portable": "Ashlight-Portable.zip",
-  "portableSha256": "9bf38807c34447be05617505889e1efaace556deaa186c0bc08f5b8ff811b6a3",
-  "notes": "Potato mode now really lowers textures in DirectX 11 games. Start game goes through Steam, Epic or Xbox, so anti-cheat runs as usual. A calmer crosshair page with small competitive crosshairs. Paste a crosshair code from VALORANT or CS2. New versions are now needed to keep using Ashlight, and updating takes one click. Get help, report a problem or send an idea on the website, with a private page for the answers. The extra bar of buttons on top of pages is gone. PC usage shows numbers right away and covers every program. Four new boosts: faster windowed games, game comes first, no Sticky Keys pop-up and fewer Windows effects. The setup checks for space, checks that every file arrived, and puts the old version back if one didn't."
+  "sha256": "2317bc61b4b535d73ac6b42cbf7c73cb5824ec1d2d71b79f6f08945a56385013",
+  "appSha256": "7e8707934cdb97118eae57b4da954d87a6cd07945774d655021967a37eaa761c",
+  "notes": "Pages, cards, switches and the menu now move smoothly, and Animations in Customize turns that off. The button rows at the top of Home, Settings and Crosshair are gone, and everything on them is on the page itself. Clicking a song under Played lately no longer sends you to Spotify. Sliders have a plain line."
 }

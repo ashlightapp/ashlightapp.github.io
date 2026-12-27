@@ -1,6 +1,6 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "file": "AshGuard-Setup.exe",
-  "sha256": "d47c02aff12faafe0b43ed149a994d5ca2b2a269dfa4becff35998e62b5698a6",
-  "notes": "It looks inside installers, RAR, 7z and CAB files, Python programs and Electron apps. New startup entries get the program behind them checked, and you hear about it when a Windows protection is switched off."
+  "sha256": "1bdd3449645705040418ef82f5dd7a6dc635ebe23108c740a7b94aaa48573eee",
+  "notes": "A new look with a clearer menu, quick switches on Home, an Activity page and AshGuard's own pop-ups. It now warns about harmful commands and swapped crypto addresses you copy, unknown programs using your camera or microphone, new browser extensions and remote-control apps. The real EasyAntiCheat, BattlEye and Vanguard are left alone. Plans are now Day, 14 days, 30 days and Lifetime. All of it is still free."
 }
