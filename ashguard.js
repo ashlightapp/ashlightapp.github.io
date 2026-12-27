@@ -21,3 +21,18 @@ tabs.forEach((tab, i) => {
     pick(tabs[(to + tabs.length) % tabs.length], true);
   });
 });
+
+// Prices come from the shop itself, so this page can never show an old one. Until it opens, the page says so.
+const SHOP = location.hostname === "127.0.0.1" ? "http://127.0.0.1:8093" : "https://app-804a9dc99f9869a8.up.railway.app";
+fetch(SHOP + "/shop").then((r) => (r.ok ? r.json() : null)).then((shop) => {
+  if (!shop?.open) return;
+  for (const p of shop.prices) {
+    const tile = document.querySelector(`[data-plan="${CSS.escape(p.id)}"]`);
+    if (!tile) continue;
+    tile.querySelector(".price").textContent = p.price;
+    tile.append(Object.assign(document.createElement("a"), { href: `${SHOP}/buy?plan=${encodeURIComponent(p.id)}`, textContent: "Get it" }));
+  }
+  document.querySelector(".buy strong").textContent = shop.prices[0]?.price ?? "Plans";
+  const note = document.getElementById("planNote");
+  note.textContent = note.textContent.replace("Not on sale yet. ", "Payment is handled by Stripe. ");
+}).catch(() => {});

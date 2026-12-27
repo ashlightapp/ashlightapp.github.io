@@ -3,15 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'" />
-    <title>Ashlight community</title>
-    <meta name="description" content="Suggest a feature for Ashlight or leave a review." />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://app-804a9dc99f9869a8.up.railway.app; base-uri 'none'; form-action 'none'" />
+    <title>Help and ideas for Ashlight and AshGuard</title>
+    <meta name="description" content="Get help with Ashlight or AshGuard, report a problem, suggest something or leave a review." />
     <meta property="og:title" content="Ashlight community" />
-    <meta property="og:description" content="Suggest a feature for Ashlight or leave a review." />
+    <meta property="og:description" content="Get help with Ashlight or AshGuard, report a problem, suggest something or leave a review." />
     <meta property="og:image" content="https://ashlightapp.github.io/assets/icon.png" />
     <meta name="theme-color" content="#e9eaeb" />
     <link rel="icon" href="assets/icon.png" />
-    <link rel="stylesheet" href="style.css?v=0.21.0-my575zeo" />
+    <link rel="stylesheet" href="style.css?v=0.23.0-my5aowjb" />
   </head>
   <body>
     <div class="announce" id="announce" hidden></div>
@@ -22,49 +22,76 @@
         <a href="./#features">Features</a>
         <a class="top-guard" href="ashguard.html">AshGuard</a>
         <a href="updates.html">What’s new</a>
-        <a href="community.html" aria-current="page">Community</a>
+        <a href="community.html" aria-current="page">Help</a>
         <a class="top-get" href="./#download">Download</a>
       </nav>
     </header>
 
     <main class="page">
-      <section class="wrap">
-        <h1 class="page-title">What should Ashlight do next?</h1>
+      <section class="wrap" id="compose">
+        <h1 class="page-title">How can we help?</h1>
         <div class="talk">
           <form class="write" id="write">
-            <div class="tabs" role="radiogroup" aria-label="What are you writing?">
-              <label><input type="radio" name="kind" value="Idea" checked />Idea</label>
-              <label><input type="radio" name="kind" value="Problem" />Problem</label>
-              <label><input type="radio" name="kind" value="Review" />Review</label>
+            <div class="tabs" role="radiogroup" aria-label="What is it about?">
+              <label><input type="radio" name="kind" value="support" checked />Help</label>
+              <label><input type="radio" name="kind" value="problem" />Problem</label>
+              <label><input type="radio" name="kind" value="idea" />Idea</label>
+              <label><input type="radio" name="kind" value="review" />Review</label>
+            </div>
+            <div class="pair">
+              <label>App<select id="product"><option value="ashlight">Ashlight</option><option value="ashguard">AshGuard</option></select></label>
+              <label id="nameRow" hidden>Name to show<input id="name" maxlength="32" autocomplete="nickname" placeholder="Someone" /></label>
+              <label id="versionRow">Version, if you know it<input id="version" maxlength="20" placeholder="0.23.0" autocomplete="off" /></label>
             </div>
             <div class="stars" id="stars" role="radiogroup" aria-label="Stars" hidden></div>
-            <textarea id="text" rows="6" maxlength="1500" aria-label="What you want to say" placeholder="I wish Ashlight could…"></textarea>
+            <textarea id="text" rows="7" maxlength="4000" aria-label="Your message"></textarea>
             <p class="error" id="writeError" role="alert"></p>
             <div class="write-foot">
-              <p class="meta" id="writeCount">Up to 1500 characters</p>
-              <button class="button blue" type="submit">Continue on GitHub</button>
+              <p class="meta" id="writeNote"></p>
+              <button class="button blue" type="submit" id="sendButton">Send</button>
             </div>
           </form>
           <div class="after">
-            <h2>What happens then</h2>
+            <div id="mine" hidden>
+              <h2>Your tickets</h2>
+              <ul class="ideas mine" id="mineList"></ul>
+            </div>
+            <h2>How it works</h2>
             <ol>
-              <li>GitHub opens with your words filled in. You sign in there, not here.</li>
-              <li>You press the green button to post it. Anyone can read it, so leave out private things.</li>
-              <li>Once it’s been read, ideas and reviews show up on this page.</li>
+              <li>Send your message here. No account, no email address.</li>
+              <li>You get a private page for it. Answers show up there, and you can write back.</li>
+              <li>Only you and the people who make Ashlight can read it. Ideas and reviews can be put on this page, help requests never are.</li>
             </ol>
-            <p><a href="https://github.com/ashlightapp/ashlightapp.github.io/issues">See everything that’s been posted</a></p>
           </div>
         </div>
       </section>
+      <section class="wrap" id="ticket" hidden>
+        <p><a href="community.html" id="ticketBack">Back</a></p>
+        <h1 class="page-title" id="ticketTitle"></h1>
+        <p class="meta" id="ticketMeta"></p>
+        <div class="keep" id="ticketKeep">
+          <p>This page is private. Keep its link to come back from another device. Anyone who has the link can read the ticket.</p>
+          <button type="button" class="button" id="ticketCopy">Copy link</button>
+        </div>
+        <div class="thread" id="thread" aria-live="polite"></div>
+        <form class="write" id="reply">
+          <textarea id="replyText" rows="4" maxlength="4000" aria-label="Your answer" placeholder="Write back"></textarea>
+          <p class="error" id="replyError" role="alert"></p>
+          <div class="write-foot">
+            <p class="meta">New answers show up here by themselves.</p>
+            <button class="button" type="button" id="ticketClose">Close ticket</button>
+            <button class="button blue" type="submit" id="replyButton">Send</button>
+          </div>
+        </form>
+      </section>
       <section class="wrap" id="ideasPart" hidden><h2>Ideas</h2><ul class="ideas" id="ideas"></ul></section>
       <section class="wrap" id="said" hidden><h2>Reviews</h2><div class="reviews" id="reviews"></div></section>
-      <p class="wrap meta" id="none" hidden>Nothing has been posted yet. Yours could be the first.</p>
     </main>
 
     <footer class="wrap">
       <span class="brand"><img src="assets/logo.png" alt="" width="20" height="20" />Ashlight</span>
-      <nav aria-label="Footer"><a href="updates.html">What’s new</a><a href="community.html">Community</a><a href="https://github.com/ashlightapp/ashlightapp.github.io">GitHub</a></nav>
+      <nav aria-label="Footer"><a href="updates.html">What’s new</a><a href="community.html">Help</a></nav>
     </footer>
-    <script type="module" src="site.js?v=0.21.0-my575zeo"></script>
+    <script type="module" src="site.js?v=0.23.0-my5aowjb"></script>
   </body>
 </html>

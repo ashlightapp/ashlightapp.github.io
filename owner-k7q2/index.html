@@ -5,22 +5,66 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex, nofollow" />
     <meta name="referrer" content="no-referrer" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com https://ashlightapp.github.io; img-src 'self' https://avatars.githubusercontent.com; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://app-804a9dc99f9869a8.up.railway.app https://api.github.com https://ashlightapp.github.io; img-src 'self' https://avatars.githubusercontent.com; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'" />
     <title>Ashlight panel</title>
     <link rel="icon" href="../assets/logo.png" />
-    <link rel="stylesheet" href="panel.css?v=0.21.0-my575zeo" />
+    <link rel="stylesheet" href="panel.css?v=0.23.0-my5aowjb" />
   </head>
   <body>
     <div class="sky" aria-hidden="true"></div>
     <main>
       <header>
-        <div class="brand"><img src="../assets/logo.png" alt="" /><b>Ashlight panel</b></div>
+        <div class="brand"><img src="../assets/logo.png" alt="" /><b>Control panel</b></div>
         <a id="openSite" class="link" target="_blank" rel="noopener">Open website</a>
       </header>
 
-      <section id="signIn" class="card narrow">
+      <section id="door" class="card narrow">
         <h1>Sign in</h1>
-        <p class="muted">For whoever runs <code id="repo"></code>.</p>
+        <form id="doorForm">
+          <label>Password<input id="password" type="password" autocomplete="current-password" maxlength="200" /></label>
+          <button id="doorButton" class="primary" type="submit">Sign in</button>
+          <p id="doorError" class="error" role="alert"></p>
+        </form>
+      </section>
+
+      <nav id="views" class="views" aria-label="Panel" hidden>
+        <button data-view="inbox">Inbox <b id="waiting"></b></button>
+        <button data-view="keys">Plans and keys</button>
+        <button data-view="app">App and messages</button>
+        <button id="leave" class="right">Sign out</button>
+      </nav>
+
+      <section id="inbox" hidden>
+        <div class="filters">
+          <select id="fKind" aria-label="Kind"><option value="">Everything</option><option value="support">Help</option><option value="problem">Problems</option><option value="idea">Ideas</option><option value="review">Reviews</option></select>
+          <select id="fProduct" aria-label="App"><option value="">Both apps</option><option value="ashlight">Ashlight</option><option value="ashguard">AshGuard</option></select>
+          <select id="fStatus" aria-label="Status"><option value="waiting">Waiting for you</option><option value="">Any status</option><option value="answered">Answered</option><option value="planned">Planned</option><option value="done">Done</option><option value="declined">Not planned</option><option value="closed">Closed</option></select>
+          <input id="fText" type="search" placeholder="Search" aria-label="Search" />
+        </div>
+        <div class="desk">
+          <ul id="tickets" class="tickets card"></ul>
+          <section id="ticket" class="card"></section>
+        </div>
+      </section>
+
+      <section id="keys" hidden>
+        <div class="cols">
+          <section class="card"><h2>Keys</h2><p id="shopState" class="muted"></p><ul id="keyList" class="history"></ul></section>
+          <form class="card" id="newKey">
+            <h2>New tester key</h2>
+            <p class="muted">Unlocks everything in AshGuard on up to three PCs. The key is shown once.</p>
+            <label>Who is it for?<input id="keyNote" maxlength="60" /></label>
+            <label>Works for<select id="keyDays"><option value="7">1 week</option><option value="30" selected>1 month</option><option value="365">1 year</option><option value="0">Until you stop it</option></select></label>
+            <button class="primary" type="submit">Make key</button>
+            <p id="madeKey" class="made" role="status"></p>
+          </form>
+        </div>
+      </section>
+
+      <div id="app" hidden>
+      <section id="signIn" class="card narrow">
+        <h1>App and messages</h1>
+        <p class="muted">These settings are saved straight into the website, so they need its own token. For whoever runs <code id="repo"></code>.</p>
         <ol class="steps">
           <li><a id="makeToken" class="button primary" target="_blank" rel="noopener">Make a token</a><span>GitHub opens with everything filled in.</span></li>
           <li><span>Under <b>Repository access</b>, pick <b>Only select repositories</b> and choose <b>ashlightapp.github.io</b>. Then press <b>Generate token</b>.</span></li>
@@ -102,14 +146,10 @@
             <button id="addLook" class="ghost">Add look</button>
           </section>
         </div>
-        <section class="card space-top">
-          <h2>Ideas and reviews</h2>
-          <p class="muted small">Posted on GitHub. Nothing shows on the website until you show it here.</p>
-          <ul id="suggestions" class="suggestions"></ul>
-        </section>
       </section>
+      </div>
       <p id="status" class="status" role="status"></p>
     </main>
-    <script type="module" src="panel.js?v=0.21.0-my575zeo"></script>
+    <script type="module" src="panel.js?v=0.23.0-my5aowjb"></script>
   </body>
 </html>

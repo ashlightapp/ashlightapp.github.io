@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.23.0",
+    "date": "2026-12-27",
+    "notes": "Potato mode now really lowers textures in DirectX 11 games. Start game goes through Steam, Epic or Xbox, so anti-cheat runs as usual. A calmer crosshair page with small competitive crosshairs. Paste a crosshair code from VALORANT or CS2. New versions are now needed to keep using Ashlight, and updating takes one click. Get help, report a problem or send an idea on the website, with a private page for the answers. The extra bar of buttons on top of pages is gone. PC usage shows numbers right away and covers every program. Four new boosts: faster windowed games, game comes first, no Sticky Keys pop-up and fewer Windows effects. The setup checks for space, checks that every file arrived, and puts the old version back if one didn't."
+  },
+  {
     "version": "0.21.0",
     "date": "2026-12-27",
     "notes": "The crosshair is back, with over 30 ready-made ones. Draw your own crosshair as pixel art, square by square. Keep the crosshairs you like under Mine. Potato mode is back for NVIDIA cards. Search is back above the menu. Tidier Colour, Pop-out and Potato mode pages."

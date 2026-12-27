@@ -1,9 +1,9 @@
 {
-  "version": "0.21.0",
+  "version": "0.23.0",
   "file": "Ashlight-Setup.exe",
-  "sha256": "4a4c5a18f758fc6711c48348c55ca7d57aa8f5f442921ec53bf27f0c460d9d9d",
-  "appSha256": "d27df78ed29cebd5bf6187bd4fcc22ab4d32cb1d07a0592529a3c5bf03249637",
+  "sha256": "b3525e861f06c6d14ca0c70c198a4142d57942266e198f6f250035961e06afa7",
+  "appSha256": "d95e4cc4407151c12a741ad33f8782e2af15aa4e3637bc1fd7beb495c2427b09",
   "portable": "Ashlight-Portable.zip",
-  "portableSha256": "a3fc7f4ec1a9468a3d94f9e08a91fa86899ac5b589addddf33e922d7b8895bf9",
-  "notes": "The crosshair is back, with over 30 ready-made ones. Draw your own crosshair as pixel art, square by square. Keep the crosshairs you like under Mine. Potato mode is back for NVIDIA cards. Search is back above the menu. Tidier Colour, Pop-out and Potato mode pages."
+  "portableSha256": "9bf38807c34447be05617505889e1efaace556deaa186c0bc08f5b8ff811b6a3",
+  "notes": "Potato mode now really lowers textures in DirectX 11 games. Start game goes through Steam, Epic or Xbox, so anti-cheat runs as usual. A calmer crosshair page with small competitive crosshairs. Paste a crosshair code from VALORANT or CS2. New versions are now needed to keep using Ashlight, and updating takes one click. Get help, report a problem or send an idea on the website, with a private page for the answers. The extra bar of buttons on top of pages is gone. PC usage shows numbers right away and covers every program. Four new boosts: faster windowed games, game comes first, no Sticky Keys pop-up and fewer Windows effects. The setup checks for space, checks that every file arrived, and puts the old version back if one didn't."
 }

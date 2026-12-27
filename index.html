@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://app-804a9dc99f9869a8.up.railway.app; base-uri 'none'; form-action 'none'" />
     <title>Ashlight, a display and music app for gamers</title>
     <meta name="description" content="Colour, music and small tools for gaming on Windows, in one free app. Close it and your screen goes back to normal." />
     <meta property="og:title" content="Ashlight, a display and music app for gamers" />
@@ -11,7 +11,7 @@
     <meta property="og:image" content="https://ashlightapp.github.io/assets/icon.png" />
     <meta name="theme-color" content="#e9eaeb" />
     <link rel="icon" href="assets/icon.png" />
-    <link rel="stylesheet" href="style.css?v=0.21.0-my575zeo" />
+    <link rel="stylesheet" href="style.css?v=0.23.0-my5aowjb" />
   </head>
   <body>
     <div class="announce" id="announce" hidden></div>
@@ -22,7 +22,7 @@
         <a href="#features">Features</a>
         <a class="top-guard" href="ashguard.html">AshGuard</a>
         <a href="updates.html">What’s new</a>
-        <a href="community.html">Community</a>
+        <a href="community.html">Help</a>
         <a class="top-get" href="#download">Download</a>
       </nav>
     </header>
@@ -68,8 +68,7 @@
               <div><dt>Colour</dt><dd>Brightness, contrast, gamma, shadows, warmth and more. Right-click any slider to reset it.</dd></div>
               <div><dt>Per game</dt><dd>Colours can come on with the programs you pick, and leave when you do.</dd></div>
               <div><dt>Your monitor</dt><dd>Set its brightness, contrast, size and refresh rate without its fiddly buttons.</dd></div>
-              <div><dt>Crosshair</dt><dd>Over 30 ready-made ones, or build your own shape, size and colour.</dd></div>
-              <div><dt>Pixel art</dt><dd>Draw your crosshair square by square, in up to ten colours.</dd></div>
+              <div><dt>Crosshair</dt><dd>Small, still crosshairs made for competitive games. Paste a code from VALORANT or CS2, or build your own.</dd></div>
               <div><dt>Private overlays</dt><dd>Keep your pop-outs out of recordings and screen sharing.</dd></div>
             </dl>
           </article>
@@ -100,7 +99,7 @@
               <div><dt>PC usage</dt><dd>The last minute of your processor, memory and NVIDIA graphics card, and the space on your drives.</dd></div>
               <div><dt>Using the most</dt><dd>The heaviest programs right now. Close one the normal way, so it can still ask you to save.</dd></div>
               <div><dt>Boost</dt><dd>Top power plan, Game Mode and no background recording. It all goes back when Ashlight closes.</dd></div>
-              <div><dt>Potato mode</dt><dd>Simpler textures and a frame limit for one game, set in NVIDIA’s driver. Needs an NVIDIA card.</dd></div>
+              <div><dt>Potato mode</dt><dd>Simpler textures in DirectX 11 games and a frame limit in any game, set in NVIDIA’s driver. Needs an NVIDIA card.</dd></div>
             </dl>
           </article>
           <article class="group reveal" id="f-yours">
@@ -128,13 +127,13 @@
           <details class="reveal"><summary>Windows says it protected my PC</summary><p>Ashlight isn’t signed yet, so Windows doesn’t know who made it. Click More info, then Run anyway. You can check the file first with the code under the download button.</p></details>
           <details class="reveal"><summary>Can I get banned for using it?</summary><p>Ashlight draws on top of the screen and never opens or changes a running game. Still, each game sets its own rules about overlays, and nobody can promise what an anti-cheat will do. Check the rules before you play online.</p></details>
           <details class="reveal"><summary>What happens when I close it?</summary><p>Your colours go back to normal, the pop-out leaves the screen, and anything Ashlight switched on in Windows is switched back.</p></details>
-          <details class="reveal"><summary>My antivirus warns me about it</summary><p>Ashlight is new, few people have it and it isn’t signed, so some antivirus programs guess that it’s risky. Leave your antivirus on. Check that you got the file from this page and that its code matches the one under the download button. Then you can <a href="community.html">tell us which antivirus and what it said</a>, so we can report the mistake to its maker.</p></details>
-          <details class="reveal"><summary>How do updates work?</summary><p>Ashlight fetches a new version in the background and checks it against the published code. It installs when you close the app. If anything goes wrong, the version you had is put back. You can turn this off in Settings.</p></details>
+          <details class="reveal"><summary>My antivirus warns me about it</summary><p>Ashlight is new, few people have it and it isn’t signed, so some antivirus programs guess that it’s risky. Leave your antivirus on. Check that you got the file from this page and that its code matches the one under the download button. Then you can <a href="community.html#support">tell us which antivirus and what it said</a>, so we can report the mistake to its maker.</p></details>
+          <details class="reveal"><summary>How do updates work?</summary><p>Ashlight fetches a new version in the background and checks it against the published code. When a new version is out, Ashlight asks you to update before you carry on, which takes one click and a few seconds. Your settings stay. If anything goes wrong, the version you had is put back.</p></details>
         </div>
       </section>
 
       <section class="wrap" id="download">
-        <div class="download reveal" id="dlBox">
+        <div class="download" id="dlBox">
           <div class="dl-main">
             <h2>Get Ashlight</h2>
             <p class="meta" id="dlMeta">Windows 10 and 11</p>
@@ -165,8 +164,8 @@
 
     <footer class="wrap">
       <span class="brand"><img src="assets/logo.png" alt="" width="20" height="20" />Ashlight</span>
-      <nav aria-label="Footer"><a href="ashguard.html">AshGuard</a><a href="updates.html">What’s new</a><a href="community.html">Community</a><a href="https://github.com/ashlightapp/ashlightapp.github.io">GitHub</a></nav>
+      <nav aria-label="Footer"><a href="ashguard.html">AshGuard</a><a href="updates.html">What’s new</a><a href="community.html">Help</a></nav>
     </footer>
-    <script type="module" src="site.js?v=0.21.0-my575zeo"></script>
+    <script type="module" src="site.js?v=0.23.0-my5aowjb"></script>
   </body>
 </html>

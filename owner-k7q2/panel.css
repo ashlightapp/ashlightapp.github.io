@@ -94,3 +94,29 @@ button:disabled { opacity: 0.5; pointer-events: none; }
 .primary.fit { width: auto; }
 .history li { align-items: center; }
 #addLook { margin-top: 12px; }
+
+.views { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.views button { margin: 0; padding: 9px 16px; background: transparent; color: var(--ink-2); }
+.views button.on { background: rgba(255, 255, 255, 0.12); color: #fff; }
+.views .right { margin-left: auto; }
+.views b:not(:empty) { margin-left: 8px; padding: 1px 8px; border-radius: 99px; background: #fff; color: #121316; font-size: 12px; }
+.filters { display: grid; grid-template-columns: repeat(3, auto) 1fr; gap: 8px; margin-bottom: 12px; }
+.desk { display: grid; grid-template-columns: minmax(260px, 1fr) 1.7fr; gap: 12px; align-items: start; }
+.tickets { max-height: 72vh; margin: 0; padding: 8px; overflow: auto; list-style: none; }
+.tickets button { display: grid; justify-content: stretch; gap: 2px; width: 100%; margin: 0; padding: 11px 13px; background: transparent; color: var(--ink-2); font-size: 12.5px; font-weight: 400; text-align: left; }
+.tickets button:hover { transform: none; background: rgba(255, 255, 255, 0.05); }
+.tickets button.on { background: rgba(255, 255, 255, 0.11); }
+.tickets b { overflow: hidden; color: var(--ink); font-size: 14.5px; font-weight: 500; text-overflow: ellipsis; white-space: nowrap; }
+.tickets .unread b { font-weight: 700; }
+.tickets time, .thread time { color: var(--ink-3); font-size: 12px; }
+.pad { padding: 12px; }
+.thread { display: grid; gap: 8px; max-height: 46vh; margin-bottom: 12px; overflow: auto; }
+.thread article { padding: 11px 14px; border-radius: 13px; background: rgba(0, 0, 0, 0.25); }
+.thread .team { background: rgba(255, 255, 255, 0.09); }
+.thread p { margin: 3px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.acts { flex-wrap: wrap; }
+.acts button { margin: 0; }
+.acts select { width: auto; }
+.made { margin: 14px 0 0; font: 600 16px "Plex Mono", Consolas, monospace; user-select: all; overflow-wrap: anywhere; }
+.muted:is(p) { margin-top: 0; }
+@media (max-width: 760px) { .desk, .filters { grid-template-columns: 1fr; } .tickets { max-height: 40vh; } }
