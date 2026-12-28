@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.25.0",
+    "date": "2026-12-28",
+    "notes": "Night mode: see in the dark in games like Rust. Choose from 1 to 100% how much the dark parts are brightened, and set a key to turn it on and off. It only changes your screen, never the game. Find it on the Colour page or on Home."
+  },
+  {
     "version": "0.24.2",
     "date": "2026-12-27",
     "notes": "A tidier Ashlight. Colour and Crosshair are much shorter, with the fine settings and the drawing board folded until you need them. Settings has no doubled headings, Home has a Start with Windows switch, and all boxes share one heading style."
